@@ -8,7 +8,9 @@ const CATEGORY = "Takvimler";
 const URL = "https://www.firmapromosyon.com/promosyon-takvim";
 const title = "Promosyon Takvim Modelleri | Logo Baskılı Masa ve Gemici Takvimleri";
 const description = "Logo baskılı masa ve gemici takvimlerini ölçü, karton ve spiral yapısına göre karşılaştırın. Jumbo, sıvama ve taslama takvimlerde toplu sipariş için teklif alın.";
-export const metadata: Metadata = {title,description,alternates:{canonical:URL},openGraph:{images: [{ url: "https://www.firmapromosyon.com/category-heroes/clean/promosyon-masa-takvimi-mtb-220-clean.webp", alt: "Logo baskılı promosyon ürün modelleri" }], title,description,url:URL,type:"website"}};
+export const metadata: Metadata = {
+twitter:{card:"summary_large_image",images:[{url:"https://www.firmapromosyon.com/api/kategori-paylasim/promosyon-takvim?v=2",width:1200,height:630,type:"image/png",alt:"FirmaPromosyon kategori modelleri"}]},
+title,description,alternates:{canonical:URL},openGraph:{images: [{url:"https://www.firmapromosyon.com/api/kategori-paylasim/promosyon-takvim?v=2",width:1200,height:630,type:"image/png",alt:"FirmaPromosyon kategori modelleri"}], title,description,url:URL,type:"website"}};
 const faqs = [
  {q:"Masa takvimi ile gemici takvimi arasındaki fark nedir?",a:"Masa takvimleri masaüstünde, gemici takvimleri ise duvarda kullanılmak üzere sunulur. Kullanım yeri, toplam ölçü ve reklam alanı birlikte değerlendirilmelidir."},
  {q:"Hazır masa takviminde logo nereye basılır?",a:"MTB-225 hazır masa takviminde baskı taşıyıcı bölüme uygulanır. Hazır takvim yapraklarının değişmesi standart kapsam olarak sunulmaz; istenen çalışma teklifte netleştirilir."},

@@ -75,20 +75,13 @@ export const metadata: Metadata = {
     siteName: "FirmaPromosyon",
     locale: "tr_TR",
     type: "website",
-    images: [
-      {
-        url: `${SITE_URL}/og.jpg`,
-        width: 1200,
-        height: 630,
-        alt: "Promosyon Çok Amaçlı Setler",
-      },
-    ],
+    images: [{url:"https://www.firmapromosyon.com/api/kategori-paylasim/promosyon-caki-fener-tornavida-seti?v=2",width:1200,height:630,type:"image/png",alt:"FirmaPromosyon kategori modelleri"}],
   },
   twitter: {
     card: "summary_large_image",
     title: PAGE_TITLE,
     description: PAGE_DESCRIPTION,
-    images: [`${SITE_URL}/og.jpg`],
+    images: [{url:"https://www.firmapromosyon.com/api/kategori-paylasim/promosyon-caki-fener-tornavida-seti?v=2",width:1200,height:630,type:"image/png",alt:"FirmaPromosyon kategori modelleri"}],
   },
 };
 

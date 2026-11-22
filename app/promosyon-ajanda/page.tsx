@@ -87,21 +87,14 @@ export const metadata: Metadata = {
     siteName: "FirmaPromosyon",
     locale: "tr_TR",
     type: "website",
-    images: [
-      {
-        url: `${SITE_URL}/og.jpg`,
-        width: 1200,
-        height: 630,
-        alt: "Promosyon Ajanda Modelleri",
-      },
-    ],
+    images: [{url:"https://www.firmapromosyon.com/api/kategori-paylasim/promosyon-ajanda?v=2",width:1200,height:630,type:"image/png",alt:"FirmaPromosyon kategori modelleri"}],
   },
   twitter: {
     card: "summary_large_image",
     title: "Promosyon Ajanda Modelleri | FirmaPromosyon",
     description:
       "Logo baskılı promosyon ajanda çeşitleri. Kurumsal toplu alım ve hızlı teklif.",
-    images: [`${SITE_URL}/og.jpg`],
+    images: [{url:"https://www.firmapromosyon.com/api/kategori-paylasim/promosyon-ajanda?v=2",width:1200,height:630,type:"image/png",alt:"FirmaPromosyon kategori modelleri"}],
   },
 };
 

@@ -18,9 +18,11 @@ const faqItems = [
   { question: "Toplu siparişte teslim süresi ve renkler nasıl belirlenir?", answer: "Güncel renk seçenekleri ve tedarik durumu ürün koduyla kontrol edilir. Hazırlık süresi adet, baskı yöntemi ve tasarım onayına bağlıdır. Gerekli teslim tarihini teklif talebinde belirtin." },
 ];
 export const metadata: Metadata = {
+twitter:{card:"summary_large_image",images:[{url:"https://www.firmapromosyon.com/api/kategori-paylasim/promosyon-tasli-cakmak?v=2",width:1200,height:630,type:"image/png",alt:"FirmaPromosyon kategori modelleri"}]},
+
   title: "Taşlı Promosyon Çakmak Modelleri ve Fiyatları",
   description, alternates: { canonical: PAGE_URL },
-  openGraph: {images: [{ url: "https://www.firmapromosyon.com/category-heroes/clean/promosyon-tasli-cakmak-cm-100-v2-clean.webp", alt: "Logo baskılı promosyon ürün modelleri" }],  title: "Logo Baskılı Taşlı Çakmak Modelleri", description, url: PAGE_URL, type: "website", locale: "tr_TR", siteName: "FirmaPromosyon" },
+  openGraph: {images: [{url:"https://www.firmapromosyon.com/api/kategori-paylasim/promosyon-tasli-cakmak?v=2",width:1200,height:630,type:"image/png",alt:"FirmaPromosyon kategori modelleri"}],  title: "Logo Baskılı Taşlı Çakmak Modelleri", description, url: PAGE_URL, type: "website", locale: "tr_TR", siteName: "FirmaPromosyon" },
 };
 function JsonLd({ data }: { data: Record<string, unknown> }) {
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, "\\u003c") }} />;

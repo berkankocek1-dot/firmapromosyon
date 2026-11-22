@@ -18,9 +18,11 @@ const faqItems = [
  { question: "Renk ve teslim süresi için hangi bilgiler gerekli?", answer: "Model kodunu, toplam adedi, renk dağılımını, logo dosyasını ve ihtiyaç tarihinizi paylaşın. Tedarik durumu ve baskı planı kontrol edilerek renk seçenekleri ve teslim süresi teyit edilir." },
 ];
 export const metadata: Metadata = {
+twitter:{card:"summary_large_image",images:[{url:"https://www.firmapromosyon.com/api/kategori-paylasim/promosyon-manyetolu-cakmak?v=2",width:1200,height:630,type:"image/png",alt:"FirmaPromosyon kategori modelleri"}]},
+
  title: "Manyetolu Promosyon Çakmak Modelleri ve Fiyatları", description,
  alternates: { canonical: PAGE_URL },
- openGraph: {images: [{ url: "https://www.firmapromosyon.com/category-heroes/clean/promosyon-cricket-mayyetolu-sibopsuz-cakmak-cm-150-clean.webp", alt: "Logo baskılı promosyon ürün modelleri" }],  title: "Logo Baskılı Manyetolu Çakmak Modelleri", description, url: PAGE_URL, type: "website", locale: "tr_TR", siteName: "FirmaPromosyon" },
+ openGraph: {images: [{url:"https://www.firmapromosyon.com/api/kategori-paylasim/promosyon-manyetolu-cakmak?v=2",width:1200,height:630,type:"image/png",alt:"FirmaPromosyon kategori modelleri"}],  title: "Logo Baskılı Manyetolu Çakmak Modelleri", description, url: PAGE_URL, type: "website", locale: "tr_TR", siteName: "FirmaPromosyon" },
 };
 function JsonLd({ data }: { data: Record<string, unknown> }) {
  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, "\\u003c") }} />;

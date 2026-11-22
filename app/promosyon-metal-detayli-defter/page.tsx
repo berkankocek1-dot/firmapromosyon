@@ -33,9 +33,11 @@ const faqItems = [
   }
 ];
 export const metadata: Metadata = {
+twitter:{card:"summary_large_image",images:[{url:"https://www.firmapromosyon.com/api/kategori-paylasim/promosyon-metal-detayli-defter?v=2",width:1200,height:630,type:"image/png",alt:"FirmaPromosyon kategori modelleri"}]},
+
  title: "Metal Detaylı Promosyon Defter Modelleri ve Fiyatları", description,
  alternates: { canonical: PAGE_URL },
- openGraph: {images: [{ url: "https://www.firmapromosyon.com/products/promosyon-tarihsiz-defter-td-101.jpg", alt: "Logo baskılı promosyon ürün modelleri" }],  title: "Logo Baskılı Metal Detaylı Defter Modelleri", description, url: PAGE_URL, type: "website", locale: "tr_TR", siteName: "FirmaPromosyon" },
+ openGraph: {images: [{url:"https://www.firmapromosyon.com/api/kategori-paylasim/promosyon-metal-detayli-defter?v=2",width:1200,height:630,type:"image/png",alt:"FirmaPromosyon kategori modelleri"}],  title: "Logo Baskılı Metal Detaylı Defter Modelleri", description, url: PAGE_URL, type: "website", locale: "tr_TR", siteName: "FirmaPromosyon" },
 };
 function JsonLd({ data }: { data: Record<string, unknown> }) {
  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, "\\u003c") }} />;

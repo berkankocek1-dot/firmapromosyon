@@ -18,9 +18,11 @@ const faqItems = [
  { question: "Mini promosyon çakmak fiyatları baskı dahil mi?", answer: "Kartlarda tutarlar baskı hariç TL + KDV olarak gösterilir. Toplam teklif ürün kodu, adet, renk dağılımı, logo ve baskı yönüne göre hazırlanır. Tedarik durumu ve teslim süresi sipariş öncesinde teyit edilir." },
 ];
 export const metadata: Metadata = {
+twitter:{card:"summary_large_image",images:[{url:"https://www.firmapromosyon.com/api/kategori-paylasim/promosyon-mini-cakmak?v=2",width:1200,height:630,type:"image/png",alt:"FirmaPromosyon kategori modelleri"}]},
+
  title: "Mini Boy Promosyon Çakmak Modelleri ve Fiyatları", description,
  alternates: { canonical: PAGE_URL },
- openGraph: {images: [{ url: "https://www.firmapromosyon.com/category-heroes/clean/promosyon-manyetolu-siboplu-cakmak-cm-250-clean.webp", alt: "Logo baskılı promosyon ürün modelleri" }],  title: "Logo Baskılı Mini Boy Çakmak Modelleri", description, url: PAGE_URL, type: "website", locale: "tr_TR", siteName: "FirmaPromosyon" },
+ openGraph: {images: [{url:"https://www.firmapromosyon.com/api/kategori-paylasim/promosyon-mini-cakmak?v=2",width:1200,height:630,type:"image/png",alt:"FirmaPromosyon kategori modelleri"}],  title: "Logo Baskılı Mini Boy Çakmak Modelleri", description, url: PAGE_URL, type: "website", locale: "tr_TR", siteName: "FirmaPromosyon" },
 };
 function JsonLd({ data }: { data: Record<string, unknown> }) {
  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, "\\u003c") }} />;

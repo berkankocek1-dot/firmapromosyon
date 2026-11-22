@@ -18,9 +18,11 @@ const faqItems = [
  { question: "Büyük hacimli termos fiyatına baskı dahil mi?", answer: "Kartlarda tutarlar baskı hariç TL + KDV olarak sunulur. Logo yöntemi, baskı yönü, adet ve ek paketleme talepleriyle toplam teklif hazırlanır. Tedarik durumu ve teslim süresi sipariş kapsamına göre teyit edilir." },
 ];
 export const metadata: Metadata = {
+twitter:{card:"summary_large_image",images:[{url:"https://www.firmapromosyon.com/api/kategori-paylasim/promosyon-buyuk-hacimli-termos?v=2",width:1200,height:630,type:"image/png",alt:"FirmaPromosyon kategori modelleri"}]},
+
  title: "Büyük Hacimli Promosyon Termos Modelleri ve Fiyatları", description,
  alternates: { canonical: PAGE_URL },
- openGraph: {images: [{ url: "https://www.firmapromosyon.com/products/promosyon-termos-tk-120-v2.jpg", alt: "Logo baskılı promosyon ürün modelleri" }],  title: "Logo Baskılı Büyük Hacimli Termos Modelleri", description, url: PAGE_URL, type: "website", locale: "tr_TR", siteName: "FirmaPromosyon" },
+ openGraph: {images: [{url:"https://www.firmapromosyon.com/api/kategori-paylasim/promosyon-buyuk-hacimli-termos?v=2",width:1200,height:630,type:"image/png",alt:"FirmaPromosyon kategori modelleri"}],  title: "Logo Baskılı Büyük Hacimli Termos Modelleri", description, url: PAGE_URL, type: "website", locale: "tr_TR", siteName: "FirmaPromosyon" },
 };
 function JsonLd({ data }: { data: Record<string, unknown> }) {
  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, "\\u003c") }} />;

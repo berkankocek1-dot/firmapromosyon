@@ -18,9 +18,11 @@ const faqItems = [
  { question: "Metal promosyon USB bellek için nasıl teklif alınır?", answer: "Model kodu, kapasite, adet, gövde rengi ve logo dosyanızı paylaşın. Baskı yöntemi, tek veya çift yön uygulama, varsa kutu veya dosya yükleme talebini ayrıca belirtin. Güncel fiyat, tedarik durumu ve teslim süresi bu kapsama göre teyit edilir." },
 ];
 export const metadata: Metadata = {
+twitter:{card:"summary_large_image",images:[{url:"https://www.firmapromosyon.com/api/kategori-paylasim/promosyon-metal-usb-bellek?v=2",width:1200,height:630,type:"image/png",alt:"FirmaPromosyon kategori modelleri"}]},
+
  title: "Metal Promosyon USB Bellek Modelleri ve Fiyatları", description,
  alternates: { canonical: PAGE_URL },
- openGraph: {images: [{ url: "https://www.firmapromosyon.com/products/promosyon-usb-bellek-ub-101.jpg", alt: "Logo baskılı promosyon ürün modelleri" }],  title: "Logo Baskılı Metal USB Bellek Modelleri", description, url: PAGE_URL, type: "website", locale: "tr_TR", siteName: "FirmaPromosyon" },
+ openGraph: {images: [{url:"https://www.firmapromosyon.com/api/kategori-paylasim/promosyon-metal-usb-bellek?v=2",width:1200,height:630,type:"image/png",alt:"FirmaPromosyon kategori modelleri"}],  title: "Logo Baskılı Metal USB Bellek Modelleri", description, url: PAGE_URL, type: "website", locale: "tr_TR", siteName: "FirmaPromosyon" },
 };
 function JsonLd({ data }: { data: Record<string, unknown> }) {
  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, "\\u003c") }} />;

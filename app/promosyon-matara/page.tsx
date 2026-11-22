@@ -46,8 +46,8 @@ export const metadata: Metadata = {
   description,
   alternates: { canonical: PAGE_URL },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large" } },
-  openGraph: { title: PAGE_TITLE, description, url: PAGE_URL, siteName: "FirmaPromosyon", locale: "tr_TR", type: "website", images: [{ url: `${SITE_URL}/og.jpg`, width: 1200, height: 630, alt: "Cam ve Plastik Promosyon Matara Modelleri" }] },
-  twitter: { card: "summary_large_image", title: PAGE_TITLE, description, images: [`${SITE_URL}/og.jpg`] },
+  openGraph: { title: PAGE_TITLE, description, url: PAGE_URL, siteName: "FirmaPromosyon", locale: "tr_TR", type: "website", images: [{url:"https://www.firmapromosyon.com/api/kategori-paylasim/promosyon-matara?v=2",width:1200,height:630,type:"image/png",alt:"FirmaPromosyon kategori modelleri"}] },
+  twitter: { card: "summary_large_image", title: PAGE_TITLE, description, images: [{url:"https://www.firmapromosyon.com/api/kategori-paylasim/promosyon-matara?v=2",width:1200,height:630,type:"image/png",alt:"FirmaPromosyon kategori modelleri"}] },
 };
 
 function JsonLd({ data }: { data: Record<string, unknown> }) {

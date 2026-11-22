@@ -18,9 +18,11 @@ const faqItems = [
  { question: "Turbo promosyon çakmak fiyatları baskılı mı?", answer: "Ürün kartlarındaki tutarlar TL + KDV olarak, baskı hariç gösterilir. Baskılı toplam teklif için model kodu, adet, gövde rengi ve tasarım bilgileri gerekir. Güncel tedarik durumu ve teslim süresi teklif sırasında teyit edilir." },
 ];
 export const metadata: Metadata = {
+twitter:{card:"summary_large_image",images:[{url:"https://www.firmapromosyon.com/api/kategori-paylasim/promosyon-turbo-cakmak?v=2",width:1200,height:630,type:"image/png",alt:"FirmaPromosyon kategori modelleri"}]},
+
  title: "Turbo Promosyon Çakmak Modelleri ve Fiyatları", description,
  alternates: { canonical: PAGE_URL },
- openGraph: {images: [{ url: "https://www.firmapromosyon.com/category-heroes/clean/promosyon-manyetolu-turbo-ruzgar-cakmak-cm-350-clean.webp", alt: "Logo baskılı promosyon ürün modelleri" }],  title: "Logo Baskılı Turbo Çakmak Modelleri", description, url: PAGE_URL, type: "website", locale: "tr_TR", siteName: "FirmaPromosyon" },
+ openGraph: {images: [{url:"https://www.firmapromosyon.com/api/kategori-paylasim/promosyon-turbo-cakmak?v=2",width:1200,height:630,type:"image/png",alt:"FirmaPromosyon kategori modelleri"}],  title: "Logo Baskılı Turbo Çakmak Modelleri", description, url: PAGE_URL, type: "website", locale: "tr_TR", siteName: "FirmaPromosyon" },
 };
 function JsonLd({ data }: { data: Record<string, unknown> }) {
  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, "\\u003c") }} />;

@@ -7,7 +7,9 @@ const CATEGORY = "Yoyo ve Boyun Askı İpleri";
 const URL = "https://www.firmapromosyon.com/promosyon-yoyo-ve-boyun-aski-ipleri";
 const title = "Promosyon Yoyo ve Boyun Askı İpleri | Logo Baskılı Yaka Kartı Askıları";
 const description = "Personel kartı, fuar ve etkinlikler için logo baskılı boyun askı ipi ve yoyo seçeneklerini inceleyin. Adet, tasarım ve aksesuar ihtiyacınızla teklif alın.";
-export const metadata:Metadata = {title,description,alternates:{canonical:URL},openGraph:{images: [{ url: "https://www.firmapromosyon.com/category-heroes/clean/promosyon-saten-boyun-aski-ipi-byn-100-bati-38fbef52d1-clean.webp", alt: "Logo baskılı promosyon ürün modelleri" }], title,description,url:URL,type:"website"}};
+export const metadata:Metadata = {
+twitter:{card:"summary_large_image",images:[{url:"https://www.firmapromosyon.com/api/kategori-paylasim/promosyon-yoyo-ve-boyun-aski-ipleri?v=2",width:1200,height:630,type:"image/png",alt:"FirmaPromosyon kategori modelleri"}]},
+title,description,alternates:{canonical:URL},openGraph:{images: [{url:"https://www.firmapromosyon.com/api/kategori-paylasim/promosyon-yoyo-ve-boyun-aski-ipleri?v=2",width:1200,height:630,type:"image/png",alt:"FirmaPromosyon kategori modelleri"}], title,description,url:URL,type:"website"}};
 const faqs = [
  {q:"Yoyo ile boyun askı ipi arasındaki fark nedir?",a:"Yoyo, kartın geri sarılan bir kordonla taşınması için kullanılan kart tutucudur. Boyun askı ipi ise kartı boyunda taşımaya yarar. Uygun seçenek kullanım yerine ve kart bağlantısına göre belirlenir."},
  {q:"Logo baskılı boyun askı ipi için hangi bilgiler gerekir?",a:"Adet, logo dosyası, renk tercihi ve kullanım amacı paylaşılmalıdır. İp ölçüsü, malzeme, baskı yönü ve bağlantı aksesuarı güncel seçenekler üzerinden netleştirilir."},

@@ -20,12 +20,12 @@ export const metadata: Metadata = {
     title: "Promosyon Metal Kalem Modelleri ve Fiyatları",
     description, url: PAGE_URL, type: "website",
     locale: "tr_TR", siteName: "FirmaPromosyon",
-    images: [SITE_URL + "/og.jpg"],
+    images: [{url:"https://www.firmapromosyon.com/api/kategori-paylasim/promosyon-metal-kalem?v=2",width:1200,height:630,type:"image/png",alt:"FirmaPromosyon kategori modelleri"}],
   },
   twitter: {
     card: "summary_large_image",
     title: "Promosyon Metal Kalem Modelleri ve Fiyatları",
-    description, images: [SITE_URL + "/og.jpg"],
+    description, images: [{url:"https://www.firmapromosyon.com/api/kategori-paylasim/promosyon-metal-kalem?v=2",width:1200,height:630,type:"image/png",alt:"FirmaPromosyon kategori modelleri"}],
   },
 };
 

@@ -13,8 +13,10 @@ const title = "Promosyon Küp Bloknot Modelleri ve Fiyatları";
 const description = "250, 375, 500 ve 750 yapraklı logo baskılı promosyon küp bloknotları karşılaştırın. Kutu, kağıt ve tasarım kapsamıyla toptan fiyat teklifi alın.";
 const faqItems = [{"question": "Hangi küp bloknot kapasiteleri var?", "answer": "MTB-100 250, MTB-110 375, MTB-120 500 ve MTB-130 750 yaprak olarak belirtilir."}, {"question": "Modellerin ölçüleri nedir?", "answer": "MTB-100 8 × 8 × 3 cm; MTB-110 8 × 8 × 4 cm; MTB-120 8 × 8 × 5 cm; MTB-130 8 × 8 × 8 cm ölçüsündedir."}, {"question": "İç kağıt ve kutu gramajı aynı mı?", "answer": "Hayır. İç kağıt 80 gr birinci hamurdur. Kutu MTB-110’da 300 gr; diğer üç modelde 350 gr Amerikan Bristol olarak belirtilir."}, {"question": "Küp bloknot yaprakları yapışkanlı mı?", "answer": "Ürün kayıtlarında yapışkanlı yaprak özelliği belirtilmez. Bu ihtiyaç ayrıca teyit edilir."}, {"question": "Logo baskısı ve fiyat nasıl belirlenir?", "answer": "Kutu ve iç yaprak tasarımı, baskı yöntemi, adet ve kaplama üzerinden teklif hazırlanır. Mevcut kayıtlarda sabit liste fiyatı bulunmaz."}, {"question": "Minimum sipariş ve teslim süresi nedir?", "answer": "Minimum adet ve termin sipariş kapsamı ve üretim planına göre teklif aşamasında belirlenir."}];
 export const metadata: Metadata = {
+twitter:{card:"summary_large_image",images:[{url:"https://www.firmapromosyon.com/api/kategori-paylasim/promosyon-kup-bloknot?v=2",width:1200,height:630,type:"image/png",alt:"FirmaPromosyon kategori modelleri"}]},
+
  title, description, alternates: { canonical: PAGE_URL },
- openGraph: {images: [{ url: "https://www.firmapromosyon.com/category-heroes/clean/promosyon-250-yaprakli-kup-bloknot-mtb-100-clean.webp", alt: "Logo baskılı promosyon ürün modelleri" }],  title, description, url: PAGE_URL, type: "website", locale: "tr_TR", siteName: "FirmaPromosyon" },
+ openGraph: {images: [{url:"https://www.firmapromosyon.com/api/kategori-paylasim/promosyon-kup-bloknot?v=2",width:1200,height:630,type:"image/png",alt:"FirmaPromosyon kategori modelleri"}],  title, description, url: PAGE_URL, type: "website", locale: "tr_TR", siteName: "FirmaPromosyon" },
 };
 function JsonLd({ data }: { data: Record<string, unknown> }) {
  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, "\\u003c") }} />;

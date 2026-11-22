@@ -18,9 +18,11 @@ const faqItems = [
  { question: "Dijital termos fiyatına logo ve kutu dahil mi?", answer: "Kart fiyatları baskı hariç TL + KDV olarak gösterilir. TK-200 hediye kutulu olarak tanımlanır; kutu kapsamı, logo yöntemi ve diğer paketleme istekleri teklif sırasında netleştirilir. Bütün modeller aynı kutuyla sunuluyor kabul edilmemelidir." },
 ];
 export const metadata: Metadata = {
+twitter:{card:"summary_large_image",images:[{url:"https://www.firmapromosyon.com/api/kategori-paylasim/promosyon-dijital-gostergeli-termos?v=2",width:1200,height:630,type:"image/png",alt:"FirmaPromosyon kategori modelleri"}]},
+
  title: "Dijital Göstergeli Promosyon Termos Modelleri ve Fiyatları", description,
  alternates: { canonical: PAGE_URL },
- openGraph: {images: [{ url: "https://www.firmapromosyon.com/products/promosyon-termos-tk-195-v2.jpg", alt: "Logo baskılı promosyon ürün modelleri" }],  title: "Logo Baskılı Dijital Göstergeli Termos Modelleri", description, url: PAGE_URL, type: "website", locale: "tr_TR", siteName: "FirmaPromosyon" },
+ openGraph: {images: [{url:"https://www.firmapromosyon.com/api/kategori-paylasim/promosyon-dijital-gostergeli-termos?v=2",width:1200,height:630,type:"image/png",alt:"FirmaPromosyon kategori modelleri"}],  title: "Logo Baskılı Dijital Göstergeli Termos Modelleri", description, url: PAGE_URL, type: "website", locale: "tr_TR", siteName: "FirmaPromosyon" },
 };
 function JsonLd({ data }: { data: Record<string, unknown> }) {
  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, "\\u003c") }} />;
