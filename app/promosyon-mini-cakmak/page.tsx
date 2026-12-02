@@ -9,12 +9,12 @@ import { isMiniLighter } from "@/data/lighterSubcategories";
 const CATEGORY = "Çakmak";
 const SITE_URL = "https://www.firmapromosyon.com";
 const PAGE_URL = `${SITE_URL}/promosyon-mini-cakmak`;
-const description = "Mini boy promosyon çakmak modellerini inceleyin. CM-250, CM-400 ve mini turbo CM-550 seçeneklerini karşılaştırıp logo baskılı toplu sipariş için teklif alın.";
+const description = "Mini boy promosyon çakmak modellerini inceleyin. CM-250 ve mini turbo CM-550 seçeneklerini karşılaştırıp logo baskılı toplu sipariş için teklif alın.";
 const faqItems = [
- { question: "Mini boy çakmaklar aynı ateşleme türüne mi sahip?", answer: "Hayır. CM-250 manyetolu siboplu, CM-400 taşlı siboplu ve CM-550 manyetolu mini turbo rüzgar modeli olarak tanımlanır. Küçük gövde tercihini ateşleme ve alev özelliğinden ayrı değerlendirin." },
+ { question: "Mini boy çakmaklar aynı ateşleme türüne mi sahip?", answer: "Hayır. CM-250 manyetolu siboplu, CM-550 ise manyetolu mini turbo rüzgar modeli olarak tanımlanır. Küçük gövde tercihini ateşleme ve alev özelliğinden ayrı değerlendirin." },
  { question: "Mini boy ifadesi belirli bir ölçüyü mü gösterir?", answer: "Bu sayfa ürün başlığı veya kısa açıklamasında mini boy ya da mini turbo olarak belirtilen modelleri bir araya getirir. Ortak bir santimetre ölçüsü vaat edilmez. Her modelin dış ölçüsünü kendi detay sayfasından kontrol edin." },
  { question: "Mini çakmağın iki yüzüne logo basılabilir mi?", answer: "Çift yön uygulama imkanı seçilen ürünün yüzeyine ve baskı alanına bağlıdır. Logo dosyasını ve ikinci yüzeye yerleştirmek istediğiniz bilgileri paylaşarak uygunluğu teyit edin." },
- { question: "Bütün mini çakmaklar doldurulabilir mi?", answer: "Mini boy olması dolum özelliğini belirlemez. CM-250 ile CM-400 siboplu olarak tanımlanır. Diğer modellerin dolum bilgisini ayrıca kontrol edin; yalnız boyut veya turbo ifadesinden dolum özelliği çıkarmayın." },
+ { question: "Bütün mini çakmaklar doldurulabilir mi?", answer: "Mini boy olması dolum özelliğini belirlemez. CM-250 siboplu olarak tanımlanır. Diğer modellerin dolum bilgisini ayrıca kontrol edin; yalnız boyut veya turbo ifadesinden dolum özelliği çıkarmayın." },
  { question: "Mini promosyon çakmak fiyatları baskı dahil mi?", answer: "Kartlarda tutarlar baskı hariç TL + KDV olarak gösterilir. Toplam teklif ürün kodu, adet, renk dağılımı, logo ve baskı yönüne göre hazırlanır. Tedarik durumu ve teslim süresi sipariş öncesinde teyit edilir." },
 ];
 export const metadata: Metadata = {
@@ -41,7 +41,7 @@ export default function Page() {
    <section className="mb-8 rounded-2xl bg-gray-50 px-6 py-6 text-black md:px-8 md:py-6 border border-gray-200">
     <nav aria-label="Sayfa yolu" className="mb-5 text-sm text-gray-600"><Link href="/" className="underline">Ana Sayfa</Link> / <Link href="/promosyon-cakmak" className="underline">Promosyon Çakmak</Link> / Mini Boy Çakmak</nav><div className="mt-4 grid items-center gap-6 lg:grid-cols-[minmax(0,1fr)_280px]"><div>
     <h1 className="text-[26px] font-extrabold leading-tight text-black sm:text-[32px]">Logo Baskılı Mini Boy Promosyon Çakmak Modelleri</h1>
-    <p className="mt-3 max-w-3xl leading-7 text-gray-600">Mini boy gövde arayanlar için CM-250, CM-400 ve mini turbo CM-550 seçeneklerini karşılaştırın. Ateşleme yapısını, dolum bilgisini ve küçük yüzeye uygun logo yerleşimini değerlendirerek baskılı toplu sipariş için teklif alın.</p>
+    <p className="mt-3 max-w-3xl leading-7 text-gray-600">Mini boy gövde arayanlar için CM-250 ve mini turbo CM-550 seçeneklerini karşılaştırın. Ateşleme yapısını, dolum bilgisini ve küçük yüzeye uygun logo yerleşimini değerlendirerek baskılı toplu sipariş için teklif alın.</p>
     <div className="mt-5 flex flex-wrap gap-3"><Link href="/kurumsal-teklif-al" className="inline-flex min-h-11 items-center rounded-xl bg-black px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-gray-800">Baskılı Sipariş İçin Teklif Al</Link><Link href="/promosyon-cakmak" className="rounded-full border border-gray-200 px-5 py-3 text-sm font-semibold text-black">Tüm Çakmak Modelleri</Link></div>
    </div>{list[0] && <div className="relative hidden h-52 w-full lg:block"><Image src="/category-heroes/clean/promosyon-manyetolu-siboplu-cakmak-cm-250-clean.webp" alt={list[0].title} fill unoptimized sizes="280px" className="object-contain mix-blend-multiply" /></div>}</div></section>
 
@@ -51,11 +51,10 @@ export default function Page() {
         <p>Mini çakmak grubu tek bir ateşleme veya alev türünü ifade etmez. Ürün bilgilerinde mini olarak tanımlanan modeller küçük gövde tercihi etrafında bir araya gelir. Seçim yaparken dış ölçü, logo alanı ve kullanım özelliklerini ayrı ayrı inceleyin.</p>
         <div className="overflow-x-auto"><table className="w-full min-w-[480px] text-left text-sm"><caption className="sr-only">Mini boy çakmak model farkları</caption><thead><tr><th scope="col" className="p-3 text-black">Model</th><th scope="col" className="p-3 text-black">Belirtilen ürün yapısı</th><th scope="col" className="p-3 text-black">Karşılaştırma noktası</th></tr></thead><tbody>{[
          ["CM-250", "Mini boy manyetolu siboplu", "Manyetolu ateşleme ve dolum bilgisi"],
-         ["CM-400", "Mini boy taşlı siboplu", "Taşlı ateşleme ve dolum bilgisi"],
          ["CM-550", "Manyetolu mini turbo rüzgar", "Turbo özelliği ve gövde ölçüsü"],
         ].map(([code, feature, check]) => <tr key={code} className="border-t border-gray-200"><th scope="row" className="p-3 font-semibold text-black">{code}</th><td className="p-3">{feature}</td><td className="p-3">{check}</td></tr>)}</tbody></table></div>
-        <h3 className="text-xl font-bold text-black">CM-250 ile CM-400 Arasındaki Ateşleme Farkı</h3>
-        <p>CM-250 manyetolu, CM-400 ise taşlı model olarak tanımlanır. Her ikisinin adında sibop bilgisi bulunmasına rağmen ateşleme tercihleri farklıdır. Boyut odaklı seçim yaparken hedeflediğiniz ürün yapısını da belirtin; benzer görünen küçük gövdeler aynı teknik özellikleri taşımayabilir.</p>
+        <h3 className="text-xl font-bold text-black">Mini Çakmaklarda Ateşleme ve Alev Türü</h3>
+        <p>CM-250, manyetolu ve siboplu bir modeldir. CM-550 ise manyetolu ateşlemeyi turbo alevle birleştirir. Boyut odaklı seçim yaparken hedeflediğiniz ürün yapısını da belirtin; benzer görünen küçük gövdeler aynı teknik özellikleri taşımayabilir.</p>
         <h3 className="text-xl font-bold text-black">CM-550 Mini Turbo Seçeneği</h3>
         <p>Mini gövdede turbo rüzgar özelliği arıyorsanız CM-550 ürün detaylarını inceleyebilirsiniz. Turbo tanımı bütün ortamlar veya rüzgar şiddetleri için performans garantisi değildir. Modelin belirtilen kullanım özelliklerini esas alın; dolum gibi ayrı bir özelliği yalnız turbo adından çıkarmayın.</p>
         <h3 className="text-xl font-bold text-black">Küçük Gövdede Okunabilir Logo Tasarımı</h3>

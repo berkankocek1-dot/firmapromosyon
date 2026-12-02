@@ -23,6 +23,7 @@ const hiddenProductSlugs = new Set<string>([
   "promosyon-wireless-sarj-standi-pb-420-15w-typec",
   "promosyon-wireless-stand-set-pb-425-3lu-15w-typec",
   "promosyon-wireless-stand-set-pb-430-isikli-logolu-15w",
+  "promosyon-tasli-siboplu-cakmak-mini-boy-cm-400",
   "promosyon-anahtarlik-an-540",
   "promosyon-kalem-seti-ks-235-ozel-tasarim-lazer-baski",
   "promosyon-ahsap-kalem-ks-335-tekli-roller",
@@ -56,6 +57,8 @@ const hiddenProductSlugs = new Set<string>([
   "promosyon-metal-kalem-mk-480",
   "promosyon-metal-kalem-mk-490",
   "promosyon-plastik-kalem-pls-600",
+  "promosyon-tasli-siboplu-cakmak-cm-200",
+  "promosyon-yoyo-ve-boyun-aski-ipleri",
 ]);
 
 export function isProductVisible(product: { slug: string }): boolean {

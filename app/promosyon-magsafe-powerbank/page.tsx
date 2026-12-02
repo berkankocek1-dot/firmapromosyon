@@ -45,7 +45,7 @@ export default function Page() {
    <div className="overflow-x-auto"><table className="w-full min-w-[480px] text-left text-sm"><caption className="sr-only">MagSafe powerbank modellerinin kapasite karşılaştırması</caption><thead><tr><th scope="col" className="p-3 text-black">Kapasite</th><th scope="col" className="p-3 text-black">Modeller</th><th scope="col" className="p-3 text-black">Karşılaştırılacak ayrıntı</th></tr></thead><tbody>{[
     ["5.000 mAh","PB-190, PB-200","Ölçü, ağırlık ve cihaz uyumu"],
     ["8.000 mAh","PB-100","Kablolu ve kablosuz özellikler"],
-    ["10.000 mAh","PB-111, PB-170, PB-180, PB-230, PB-270, PB-320","Çıkış gücü, ek işlevler ve logo alanı"],
+    ["10.000 mAh","PB-111, PB-116, PB-170, PB-180, PB-230, PB-270, PB-320","Çıkış gücü, ek işlevler ve logo alanı"],
    ].map(([capacity,models,detail])=><tr key={capacity} className="border-t border-gray-200"><th scope="row" className="p-3 font-semibold text-black">{capacity}</th><td className="p-3">{models}</td><td className="p-3">{detail}</td></tr>)}</tbody></table></div>
    <h3 className="text-xl font-bold text-black">Manyetik Tutunma ve Kablosuz Şarj</h3>
    <p>Manyetik yerleşim ve kablosuz enerji aktarımı farklı özelliklerdir. Telefonun ve kullanılan kılıfın desteğini kontrol edin. MagSafe uyumlu ifadesinden bütün modellerin Apple sertifikalı olduğu, Qi2 desteği sunduğu veya her cihazda aynı güce ulaşacağı sonucu çıkarılamaz. Belirli bir telefon serisine hediye hazırlıyorsanız cihazları teklif talebinde belirtin.</p>

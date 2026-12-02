@@ -2,8 +2,8 @@
   "version": 2,
   "pages": {
     "/": {
-      "hash": "f66033630856e53864eaa2208a96ce68aa9751136fc0bfdd25ba8b6ca344f86e",
-      "lastModified": "2026-11-17T22:40:35.462Z"
+      "hash": "0f8bfff9631642cdc9df8d093f6126c28457a65d3fe0900b797d5226d824f19d",
+      "lastModified": "2026-12-01T23:58:11.963Z"
     },
     "/cerez-politikasi": {
       "hash": "53a1445f1c2612330bea8db11a8749a96e464d7190c4df978b661daca41d80f7",
@@ -78,8 +78,8 @@
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/promosyon-bardak-altligi": {
-      "hash": "f894e4645b0e27f1ea8d5e5da90ee76c1eaebbfed72514d2e9621944d38bd8c8",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "7dad53839060f3fdda985c57b2a5f22d00f10b8ef1b9c2683a236f90607b1672",
+      "lastModified": "2026-12-01T23:32:00.482Z"
     },
     "/promosyon-bayraklar": {
       "hash": "47c067671fe2703dd3301344e2d2ba9b588e2574a34138567e3e00bec53a8ca0",
@@ -98,8 +98,8 @@
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/promosyon-cakmak": {
-      "hash": "f043b355afc8d6006683d0fb5df799445021ed4d6e490b120037e1b7652eb1f8",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "bdd6c4143dc6c3b06c9279bf270d618cdd699c50ca8088cef71e769cd3857c78",
+      "lastModified": "2026-12-01T23:23:10.425Z"
     },
     "/promosyon-cep-mini-boy-defter": {
       "hash": "15c17d8abb946ffbfc26fea0e71d3361f9a6b62f65eb61600458684ce9640347",
@@ -110,8 +110,8 @@
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/promosyon-defter": {
-      "hash": "ea0822da59e2de43ed87a9d9c3c021e358e87e3319030ac0acd89a7a7b6a7c0e",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "707f7cd7d20b6877022314765866620bd8a843df1be10d0072465050a4ecd106",
+      "lastModified": "2026-12-01T23:32:00.482Z"
     },
     "/promosyon-deri-anahtarlik": {
       "hash": "f58aaf41f3ce7ab2c67065cdcbd1d04f3d6b9270c7e598990c450387aee4fb17",
@@ -126,8 +126,8 @@
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/promosyon-doldurulabilir-cakmak": {
-      "hash": "a162235bee97e9c5300c542367f6f706db268d9ac8c94d7c2243a64ac0b954ff",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "de48e608a6947bc61cd76f2021dbf37b8fa63de85724337657c32aa3428fea53",
+      "lastModified": "2026-12-01T23:23:10.425Z"
     },
     "/promosyon-duvar-saatleri": {
       "hash": "2db01c41a32012fdc745897bac45744d879358491a224d31d372358bc8756611",
@@ -142,8 +142,8 @@
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/promosyon-geri-donusumlu-urunler": {
-      "hash": "9f4c0fcbd1a3fb2380196e0830e86430453b46c4b2e1f5d391e75dbec7ca32af",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "f10eca42a21cb0679092fe39d59e72ae7d6ca0bf394d62f2f21d34722b8f5cf9",
+      "lastModified": "2026-12-01T23:58:11.963Z"
     },
     "/promosyon-ham-bez-tela-canta": {
       "hash": "1e881fd141dfb2405f383ea61172588f100aa948cddde6efd40f7796dc5be2bd",
@@ -162,12 +162,12 @@
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/promosyon-imalat-urunler": {
-      "hash": "17c34c84762b55284be592d71b91d44211259e65da13a9bbbb522b787caf34c4",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "e14fd8cb62495acc3fa0a07a995642707527b0a1ceb36ad3a6de2eb73d068e6f",
+      "lastModified": "2026-12-01T23:32:00.482Z"
     },
     "/promosyon-isikli-logolu-powerbank": {
-      "hash": "d5ab0071690fc2b67ba8c57e418b3ecbe118ed3eb3d05f94d3e9e62a1fe5ba34",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "4f5a3fb0023dfb32beaa201b08c7e006ebb7a3aa4830531891d6e00eea94f2c3",
+      "lastModified": "2026-12-01T23:48:37.863Z"
     },
     "/promosyon-jel-kalem": {
       "hash": "6ff458c325476939a5a25ed4579b3eb357bdf6fd04bb62edebefeff07d11ee59",
@@ -182,12 +182,12 @@
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/promosyon-kalem-setleri": {
-      "hash": "50e811ed7215d004535764a521556e4355b8a9da59b44fe7518b56c9b1614df1",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "e927faf53de3eda4ccbc69737852247edee4cbd42ba7b583a7f71ffced1c5a6b",
+      "lastModified": "2026-12-01T23:48:37.863Z"
     },
     "/promosyon-kalem-tutuculu-defter": {
-      "hash": "219be3e4ba4c5d17a58bfa6d09e1f3c2c0b416560ea33fcf652be09e97cab0b7",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "ee1c35958dd728843f351f5e5c2496551043929b8bf5d94786f284d66d0ffd6b",
+      "lastModified": "2026-12-01T23:32:00.482Z"
     },
     "/promosyon-kareli-defter": {
       "hash": "ef676daf543385ef6a999e35d88be5215e260404048767ac2b077e082b44dd53",
@@ -218,8 +218,8 @@
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/promosyon-magsafe-powerbank": {
-      "hash": "1b64c9daf5248c7f7a0c5318f940ed597dd40c09d4cecd36bde423da18280c05",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "199ad0c2057485c11411fb1d6bfc57ca13935fce3b6ca927102dcd4cd1ecb7a0",
+      "lastModified": "2026-12-01T23:07:37.073Z"
     },
     "/promosyon-manyetolu-cakmak": {
       "hash": "df0a0aacbefb7f3972b24ae55e8ce4da9d1a27e41ea014752ef32058a7ce861f",
@@ -254,12 +254,12 @@
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/promosyon-mini-cakmak": {
-      "hash": "5e6f94f3f0be611e9240722327d0ba345fe60342d559f1c67bfb0e7eaacf0f48",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "929c860eceeb9d613d04848f3eb9c38606a4ed452e05ea24d626d5f049e7333f",
+      "lastModified": "2026-12-01T23:23:10.425Z"
     },
     "/promosyon-mouse-pad": {
-      "hash": "51f63191ef295e2bc3fb896e0cb442351498eda9a5fe832da58a1dbc1feecb66",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "1b5641d20f646fded5bceba6494be890bbdfef0858b953244417ce50a4d7bd80",
+      "lastModified": "2026-12-01T23:32:00.482Z"
     },
     "/promosyon-organizerler": {
       "hash": "c542b4c47eb936ffed600394a8c9333253cd6177929d408e2b7e3b878d083cef",
@@ -274,8 +274,8 @@
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/promosyon-powerbank": {
-      "hash": "7f52f2078fa42ec0af85e59284359e833ccff704e6f2065ac28d531299edecf7",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "d2d7088914f0a9cd3739dea92f6fd1a55e4bd3538ac06646bf97e8f593cc7536",
+      "lastModified": "2026-12-01T23:48:37.863Z"
     },
     "/promosyon-powerbank-organizer": {
       "hash": "b16422e3c714e82b6c7aa801c9ba4e1676cd0e82d5acb294e19ba0cfd1aa66ed",
@@ -294,8 +294,8 @@
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/promosyon-sapka": {
-      "hash": "59af12dae43b66da9662daf587cae0cc2a8b895be29fd2a20f85ece0e688e038",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "c715b3feb94d253630a8168557856375463a3a54329c64b893ab2bad5ea7818a",
+      "lastModified": "2026-12-01T23:32:00.482Z"
     },
     "/promosyon-sarj-kablosu": {
       "hash": "1a3264483fe36d67322da8392439d3a79618a12b967c603f1d725a9caf3f83b5",
@@ -322,8 +322,8 @@
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/promosyon-tasli-cakmak": {
-      "hash": "eeb9a7d416f2ca6cc008b4a1c0b6ccc06e886d711e73efea5ee34d60c3449499",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "9354455ad265985dd679b9fc59ec77ee4f2ffb2a3e9eb493d5070b0a08c9b082",
+      "lastModified": "2026-12-01T23:23:10.425Z"
     },
     "/promosyon-teknolojik-urunler": {
       "hash": "629011272c4a2c17e5dbfb0a6e5d02aeb069704a00a4be438dcb94852157c2eb",
@@ -342,28 +342,28 @@
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/promosyon-tisort": {
-      "hash": "f9b5633a20af42af2d8d4332eccde4433e11d9fd5cf1200d419642a08420546d",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "72d49b6c67c458ee537f44d317c48d425894aae42ae9335c9daa7f418f8fd1f6",
+      "lastModified": "2026-12-01T23:32:00.482Z"
     },
     "/promosyon-turbo-cakmak": {
       "hash": "4b0acccd3f721a3893ab71c1b8ba0a9bc007a06abc105557db736cef4000b59a",
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/promosyon-usb-bellek": {
-      "hash": "7909a40860c921bad7914d8909cc500b57e9e6b39b5b329f6bef47229f4fd0da",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "3e05327013d6044a74f4c68ef3ce7d82134eba3a09fcaa0b59ea2d5874fd1daf",
+      "lastModified": "2026-12-01T23:58:11.963Z"
     },
     "/promosyon-vip-urunler": {
-      "hash": "659797a0851f852702fdf73ddb3d0549a9aca99f779f671edf1e28000f21251e",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "e7e6373a89887e1b941694d88cb8b6c2cc681b07cf644a3d6e481d0c419d6fc5",
+      "lastModified": "2026-12-01T23:48:37.863Z"
     },
     "/promosyon-yapiskanli-notluklar": {
       "hash": "a873d98d56bac86bafcfbd004ee546b1dda4c2e3719e5cdb0a53b91e38d3cf55",
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/promosyon-yoyo-ve-boyun-aski-ipleri": {
-      "hash": "43695266933de29e673d889cd67e070d9e7907f7131971e161fddb74faec2a83",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "b6809f30a07a02c7729f76a00533cf73feb98b46c908338cf50d89b8d9a7ff85",
+      "lastModified": "2026-12-01T23:27:43.438Z"
     },
     "/rehber": {
       "hash": "0d79b44945145020379aeda7bf14ea0077e9e5d225fa5b91592a0d71165509f6",
@@ -666,8 +666,8 @@
       "lastModified": "2026-11-17T20:31:43.610Z"
     },
     "/urunler": {
-      "hash": "d4f948d6fe287d7e727049b75220e5f3e21d456b9f55fcda6e8dbe918e8b8c1c",
-      "lastModified": "2026-11-17T22:40:35.462Z"
+      "hash": "40ddfc6166d6f2130bc344273ee0d50a85150f2f9bb50df68b9f5fbc0a4131ba",
+      "lastModified": "2026-12-01T23:58:11.963Z"
     },
     "/urunler/promosyon-100-yaprak-taslama-kapak-defter-15x21-mtb-190": {
       "hash": "24420810c9648035b2a4f1733c194a2c727a521a41c06ba8a6e2d1d4b883bee8",
@@ -742,12 +742,12 @@
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/urunler/promosyon-ahsap-kalem-ks-335-tekli-roller": {
-      "hash": "8f67460558077d207c43c0817af1f025352f0d5b0585a2bdd1201b2d9294e21d",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "67e35cafb8641e3b91e401c21f0093aef6d6639b9c238b5f1e2ac813e35b6051",
+      "lastModified": "2026-12-01T23:48:37.863Z"
     },
     "/urunler/promosyon-ahsap-kalem-seti-ks-330-eco-premium": {
-      "hash": "d152b4e059f78f039a1163a2d422fa3c5cf136eebc578633771398981bdbf28c",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "5e2b8b452555fad7e43b97c5ec21764918d985af39950558b9aa35ba89fd296d",
+      "lastModified": "2026-12-01T23:48:37.863Z"
     },
     "/urunler/promosyon-ahsap-masa-seti-ah-100": {
       "hash": "cd443a82ded2192422d939a6784e491f06998218c84c0bf69b30f2546c965faf",
@@ -762,12 +762,12 @@
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/urunler/promosyon-ahsap-telefon-tutucu-att-230": {
-      "hash": "6ab6f2fd857da3108dbff6650c9f28c8ecd736754e6c8b7163c99dd71841f1a6",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "7e0978e956e76febaa281d0c20be2bace670b4efe1f04b6dad815822382a72b1",
+      "lastModified": "2026-12-01T23:58:11.963Z"
     },
     "/urunler/promosyon-ahsap-usb-bellek-ub-240": {
-      "hash": "2ed8494fd3da7e6a24c0e7bee878eaf9f8e663c01ce97a4d28e35ae1a3320de6",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "6e6f0e530e72d6e9ae119b3dbf10b9f73f2c8125ba3933e3ec6ad46b4d89e9ee",
+      "lastModified": "2026-12-01T23:58:11.963Z"
     },
     "/urunler/promosyon-ajanda-16x24-termo-deri-aj-150": {
       "hash": "891d9d59726c9416ee603c58b1ef34ff7abdc9a9704572142579c7b63f55d1da",
@@ -1094,8 +1094,8 @@
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/urunler/promosyon-anahtarlikli-usb-bellek-ub-170": {
-      "hash": "b3295800a937ac2cf1d7912791c6f98b059d1f27995dc4e77abadb44f26256a4",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "be3cea5bfd7152ef1045fd549a251da2fe3be4bcde42d0827d5e67698b124f5c",
+      "lastModified": "2026-12-01T23:58:11.963Z"
     },
     "/urunler/promosyon-arac-ici-telefon-tutucu-tt-480-magsafe-wireless-sarjli": {
       "hash": "433499c4d3a7501484c219b0bce42e7c4f986cdfcee82fc58960d92eaf24bc67",
@@ -1118,16 +1118,16 @@
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/urunler/promosyon-balon-bl-600": {
-      "hash": "c7c85418971e695b171ce8f92d28d109dcc8635a85395945efadb8b57fbef2ad",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "9668047fdad985d369bd809d9bfa6f5d92d24fdd55b4892aa068f1592b5f5bd7",
+      "lastModified": "2026-12-01T23:32:00.482Z"
     },
     "/urunler/promosyon-bambu-termos-500ml-tk-111": {
       "hash": "ab4324f1142e2086f7ed7016ed6977d6077a2f791e81e0959007322827e25d21",
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/urunler/promosyon-bardak-altligi-ba-650": {
-      "hash": "2dad029efc6a74b1b4e66f54b138a6a895af85e08801912dc475011e9fd4080e",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "b89f2af633757152732d2e1b81651f921d7d0f69457da87289b1fcd1fdd3a2af",
+      "lastModified": "2026-12-01T23:32:00.482Z"
     },
     "/urunler/promosyon-bardak-termos-240-ml-tk-265": {
       "hash": "e66ff47c1f9b52f6a9e605ff8a35c7f1f57bc1a0b76dbef227381deda21c40aa",
@@ -1138,8 +1138,8 @@
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/urunler/promosyon-bilek-destekli-mouse-pad-mp-650": {
-      "hash": "7c34158bc20c4d36eb2ba3f61b347de018e60999042cbc382cff7d52db2aef87",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "2fc0ba1edc06907b87ce73158b073aac821365431a54638eb2a87e5b67380523",
+      "lastModified": "2026-12-01T23:32:00.482Z"
     },
     "/urunler/promosyon-bluetooth-hoparlor-spk-440": {
       "hash": "5be5d61267447a3193b65ceb8de0e7c0f639f6942856993033d36fb19e9a46fe",
@@ -1198,8 +1198,8 @@
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/urunler/promosyon-cricket-mayyetolu-sibopsuz-cakmak-cm-150": {
-      "hash": "34d2eea7feb7f4c3a969f3799061081fc034c3412a58ade323cab9b5240241bb",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "d021e3de68a070898a2bd4f8963be3afea3d3ea1cc63208edf5ce52f4cc699e8",
+      "lastModified": "2026-12-01T23:20:14.923Z"
     },
     "/urunler/promosyon-damla-bayrak-byk-210-drop-flag-reklam-bayragi": {
       "hash": "caf61af95665b0f98732138d75a887e425825943499a339b40e871ad77fff7d5",
@@ -1242,8 +1242,8 @@
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/urunler/promosyon-deri-usb-bellek-ub-260": {
-      "hash": "a74c001db03b0c3b76cc7a0d1d25d0f5be5192f28bbd8108309f06a159f60f8e",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "5510cd5057355170f90b81d45b47e1ea215e37aa6747c02331fb9eb9b6f6d8e1",
+      "lastModified": "2026-12-01T23:58:11.963Z"
     },
     "/urunler/promosyon-derili-ayna-ay-110": {
       "hash": "6b84d4f664f07058ddb3f2bfdea8f0a8efe865c583379815e8455fa5ad0c3043",
@@ -1274,12 +1274,12 @@
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/urunler/promosyon-dikisli-defter-gd-100": {
-      "hash": "6e39159afd1d5115c5728735a8b8cb776ed2846a7fe2c10e1d028d3de4b31107",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "cf7506c39ab5d8c19300399577f6deee4a84d30f8033bb28ed32eb17edf9d58b",
+      "lastModified": "2026-12-01T23:58:11.963Z"
     },
     "/urunler/promosyon-dokuma-boyun-aski-ipi-byn-110": {
-      "hash": "eefbfd31b0cad77752f151aa2f9794b1a71bb0fe19de15b67a28bada3af5f407",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "a42a3fefa5dd79e677d2c511746113a17e357dcbb8aedbf153def33fa1f03e70",
+      "lastModified": "2026-12-01T23:27:43.438Z"
     },
     "/urunler/promosyon-dokunmatik-kalem-dk-500": {
       "hash": "8b1dd5f592ba7b5e5646f18cdca972e970d0cfcb69194611f62cf77ee662dbb5",
@@ -1314,8 +1314,8 @@
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/urunler/promosyon-dokunmatik-kalem-ks-320-stylus-metal": {
-      "hash": "f38dc2e1cc6bfcab2575d0b06a5d035be9ce3aa4145b8a3aa6aae14130198a01",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "dede23f8ba75e0b4b5ab71a7b996dded4d24db8e896b206b6ef00bacb379d86c",
+      "lastModified": "2026-12-01T23:48:37.863Z"
     },
     "/urunler/promosyon-dortlu-masa-bayragi-byk-140-4lu-direkli-kurumsal-bayrak-seti": {
       "hash": "88684bce4522f21c9365baf500ad0c901129d59fd0c6af9d16e6d41ee49679ce",
@@ -1530,8 +1530,8 @@
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/urunler/promosyon-frizbi-frz-160": {
-      "hash": "39dfac349521f39f7d8c4687cca9c56c14549a212cb7c9d4e9a196a5a9826e02",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "aabbac32f5499d1bf9e01d56e2c7fe76a4a55d34900c9900c3bfbbbf1c37279d",
+      "lastModified": "2026-12-01T23:32:00.482Z"
     },
     "/urunler/promosyon-gemici-takvimi-mtb-230": {
       "hash": "eaf69bf3013caacc8d8a5ca7796aa7c906f9d422fff8c62691263b940f25c94c",
@@ -1618,8 +1618,8 @@
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/urunler/promosyon-isikli-semsiye-sm-150": {
-      "hash": "76c461c117f240f204184090f69cc64c283363368027ac55fbbbbf84826cfb93",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "24e564e6de6fc4ec241dd3be7511f8c8596a38ccb1f0c35082106a2d6a6fe42c",
+      "lastModified": "2026-12-01T23:32:00.482Z"
     },
     "/urunler/promosyon-kablo-cogaltici-kbl-410": {
       "hash": "315318d448964b53396074b29bd9a3091b3edc8e38002ce3dcd45195a4e7ffd7",
@@ -1674,8 +1674,8 @@
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/urunler/promosyon-kalem-seti-ks-170": {
-      "hash": "807501ac66274346173350853ae79bfd3ad67804058a8aa3180e2bf73dfeb4db",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "dfc6904f9f1360f0a2928d05c40f32ccd84ada17babf6f4256d2e6cf6ac864da",
+      "lastModified": "2026-12-01T23:48:37.863Z"
     },
     "/urunler/promosyon-kalem-seti-ks-180-modern-sade-kutulu": {
       "hash": "38e9dd60588ce28c16a297bb9d96e79b5b7840d82d00f20fd2b388766fb19602",
@@ -1706,28 +1706,28 @@
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/urunler/promosyon-kalem-seti-ks-280": {
-      "hash": "45235282f0f2d48c46fe50b1e33bc94c26a6f19ad92a86e7ab990f9e4a54a854",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "5361537f1753f50762cb38331ef28b2f94d90d19f3d1b84fb241a4e5de3bc418",
+      "lastModified": "2026-12-01T23:48:37.863Z"
     },
     "/urunler/promosyon-kalem-seti-ks-290-siyah-minimal-premium": {
-      "hash": "4fa908b2aa22432ee14a91b94638adb54c59b7785d2cb0f20f5a32c1934352a9",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "6decd599b7bef63a2aef58416401deda2f756f3c5c2e4c183b223734ab4e09d9",
+      "lastModified": "2026-12-01T23:48:37.863Z"
     },
     "/urunler/promosyon-kalem-seti-ks-300": {
-      "hash": "15da53b75a71e58216c5aaa8a6f7160ffc8b52767af25a7712b8119583aa5374",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "6deba48251bfefe7d1a6163575379c0735f15434856a01ef4ee8a0bce3b8a1f9",
+      "lastModified": "2026-12-01T23:48:37.863Z"
     },
     "/urunler/promosyon-kalem-seti-ks-310-tekli-kutulu-metal": {
-      "hash": "9619f00e2fc705286e9a6b0abbc40ff29d84ea230159cfd16102358b3542ea19",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "5ba9709323fead4439c458700827eaa8648f21c0337cd51f42eed9dca86ac508",
+      "lastModified": "2026-12-01T23:48:37.863Z"
     },
     "/urunler/promosyon-kalem-seti-ks-340-tekli-premium-kutulu": {
-      "hash": "165ca5143a9f3ee442b66ed0c19c9309acf871079e95aaa027088c5e20914ca5",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "4fcfb554ca3f60984c9f54668f2a78eeeef82551bc587c5594793df53a12bd4b",
+      "lastModified": "2026-12-01T23:48:37.863Z"
     },
     "/urunler/promosyon-kalem-usb-bellek-ub-200": {
-      "hash": "a5b32e9fd0669c91cfb907a44b7f4f4d19b69233ecaa36ba492e022339f77e82",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "b848c0636e7e7298a9d2a73184a7cb8efbc544a567b6ce1d2b4a57d19dee761a",
+      "lastModified": "2026-12-01T23:58:11.963Z"
     },
     "/urunler/promosyon-kalem-usb-bellek-ub-420": {
       "hash": "0f328894f114edc4ce3f02ea2727caec11a87a6e2c52084d714788e2470129f8",
@@ -1746,8 +1746,8 @@
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/urunler/promosyon-kapak-acacak-ac-100": {
-      "hash": "ed7b73d8e5f281dccc1c611d9e140c363ce5fbca200956d626c86e797d214681",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "6335342cd32085cacfdc68dc1070e40783dd1cb9d8bab71a900b03dbdec5b516",
+      "lastModified": "2026-12-01T23:32:00.482Z"
     },
     "/urunler/promosyon-kapakli-usb-bellek-ub-430": {
       "hash": "8021062fc25ef513d4a4084199654dae49094adf78bbe86283466c10f728874e",
@@ -1758,8 +1758,8 @@
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/urunler/promosyon-kart-usb-bellek-ub-250": {
-      "hash": "d56d36afdcafa45e4890a21083be3cf141f4f093c8b9c1b7bdb4ed64bab8dbe0",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "670d41ddc4a849e3e0ef06feb993d3d3f81c19a0d6058952591c929ac48b6ea6",
+      "lastModified": "2026-12-01T23:58:11.963Z"
     },
     "/urunler/promosyon-karton-canta-kc-100": {
       "hash": "d7810363c2a4f20c4231035f0592169f91e3573e5c63465044fe1f1008fa0e78",
@@ -1818,12 +1818,12 @@
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/urunler/promosyon-krom-kaplama-yoyo-yoyo-150": {
-      "hash": "5e4e42ef2f02e65cd8bb7c47a36fe24534d9eed483cc2f80db8ceade2e62bb0c",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "dd04e9f06d37c4d425f8527f5aecb5e32abff0a6ae8c0647cd6e33a55bec7250",
+      "lastModified": "2026-12-01T23:27:43.438Z"
     },
     "/urunler/promosyon-kup-kagitlik-pu-150": {
-      "hash": "d1d1cb70ffbd18c0984c1af4b1b112866ce2e2f85eb4340ea7382e8ada07a44e",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "25c0aebaa0c6d469c89126e572d7d089553693108ff24daa121e3a741144b93b",
+      "lastModified": "2026-12-01T23:32:00.482Z"
     },
     "/urunler/promosyon-kutulu-kalem-usb-bellek-seti-ub-280": {
       "hash": "e2ceae6d58012e3a1b1df90b2f51e6079ab008172274240aa54b37783f653e88",
@@ -1842,8 +1842,8 @@
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/urunler/promosyon-kutulu-vip-set-ub-270": {
-      "hash": "966e4adfaa92714011e026d7773de35206410a378c8b33ad2d5346ca90632c75",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "c6ec29379c1aff5fdf1ef52b8d9a4d07f68d23e09d93b950164d169fecda8855",
+      "lastModified": "2026-12-01T23:58:11.963Z"
     },
     "/urunler/promosyon-l-masa-bayragi-byk-150-dikey-banner-tip-ofis-bayragi": {
       "hash": "9d9bb853377f57aaeeb478a2140b3bc6a66cae8cbe4d34f65174c4a298452306",
@@ -1857,37 +1857,41 @@
       "hash": "5222c972ad06d99a17c87bbad4b01d8451d6ef45cdbbb371e29a71b693a73568",
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
+    "/urunler/promosyon-magsafe-powerbank-10000mah-pb-116": {
+      "hash": "c1640b6cf1e39eb7cee3ca310e3fa0c8ea29c622781893026c1c6118b64db33d",
+      "lastModified": "2026-12-01T23:48:37.863Z"
+    },
     "/urunler/promosyon-makam-bayragi-byk-100": {
       "hash": "a9612f543e18b5acfaf1f1c50df65a5feee2a10ad54e0216b24488066c2e1754",
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/urunler/promosyon-manyetolu-cakmak-clipper-brio-cm-600": {
-      "hash": "140660729e6ad7dc71d157e5b320e23d4463026d4d7500013b7d0820e1efa3a8",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "e04045444042ae447863651bfd4bb5b39941f0ce07426ed2810b848adb08005a",
+      "lastModified": "2026-12-01T23:20:14.923Z"
     },
     "/urunler/promosyon-manyetolu-mini-turbo-ruzgar-cakmak-cm-550": {
-      "hash": "101379a0350149c364b4b6ce1bf431db62acd67348d530025242eda192333de9",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "6542b75e1a30b0c27983e937b7a0cc199bd2d003e2f54ab9dac1f37db99cbe83",
+      "lastModified": "2026-12-01T23:20:14.923Z"
     },
     "/urunler/promosyon-manyetolu-siboplu-cakmak-cm-250": {
-      "hash": "0cb71ca4a359367b7e2931ccc666a57fab8a815fe9ff25814707f305f198ca85",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "86d56af4be00297c55fee21c525a391ff2b61739562a48295419d1b9e6ec3445",
+      "lastModified": "2026-12-01T23:14:27.499Z"
     },
     "/urunler/promosyon-manyetolu-siboplu-cakmak-cm-260": {
-      "hash": "7acc300266cccbca138e9a333ab921dfab25eafd7ce0936d0cb9445334df9d7f",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "fb2b49639b85db27b65fcae5e6a9fa8851d3a14e0563a50e693cb10b5fc4c83d",
+      "lastModified": "2026-12-01T23:20:14.923Z"
     },
     "/urunler/promosyon-manyetolu-siboplu-cakmak-cm-300": {
-      "hash": "c0e3cd5a26fa6efe98178cc616c1b2d718f1cfe863f0917088e051ea40167344",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "af139557fbef41c75c4b56533c495296b924cdb5580376bddcdd84b0e9a9794b",
+      "lastModified": "2026-12-01T23:14:27.499Z"
     },
     "/urunler/promosyon-manyetolu-turbo-ruzgar-cakmak-cm-350": {
-      "hash": "fb9f61dcea74667cdd1bdb52b223e60c674138e59f9157279f1715c9100db160",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "ba1060ddfeb0505379a281a73e9da3751eb290413cb8ae62bdf6495b51f298ca",
+      "lastModified": "2026-12-01T23:14:27.499Z"
     },
     "/urunler/promosyon-manyetolu-turbo-siboplu-ruzgar-cakmak-cm-360": {
-      "hash": "12f4a303ae621e427dea54f4ae6b008fdd3f2974689b53e319f3350734bda2a0",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "a4e7415da3aa1d00cc245c11b7b5574d6864e0114beea64f6e7b48d52cb8e3d9",
+      "lastModified": "2026-12-01T23:14:27.499Z"
     },
     "/urunler/promosyon-masa-sumeni-msn-100-6-parca-deri-set": {
       "hash": "01bb116bfd7bbe381b36de82c8c63551259e08e2d0b2089efe566d88370ee40e",
@@ -2094,8 +2098,8 @@
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/urunler/promosyon-metal-usb-bellek-ub-140": {
-      "hash": "c0823d8bd0d813004f894cd1ac59a61f3cb0871fda5b06feb7d433ec116b05d1",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "a79a6338f7fd12d794ee9769255b96967423561e81288794616642391566f41e",
+      "lastModified": "2026-12-01T23:58:11.963Z"
     },
     "/urunler/promosyon-metal-usb-bellek-ub-160": {
       "hash": "a8378a5c350db77f617e31c1f2e8d63eeadff8c7293ab25611b7316c968f66d0",
@@ -2110,8 +2114,8 @@
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/urunler/promosyon-mouse-pad-mp-600": {
-      "hash": "b6562456e5f9ee622cec85c6dcb0ba1b27cd242c6cb329249677e04b4b4fd5b8",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "4ac6b135e9616e8c892b24627d03610883877ba8fba03faad163211e9ff4bfec",
+      "lastModified": "2026-12-01T23:32:00.482Z"
     },
     "/urunler/promosyon-naturel-koseli-kursun-kalem-kk-360": {
       "hash": "230bd9387695bf775d0d25709f5e9772b016336514281d40c15375d9e8103890",
@@ -2198,24 +2202,24 @@
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/urunler/promosyon-oto-kokusu-ok-750": {
-      "hash": "a9b0b89ba5edfe9d6c86fe5708a46dd37e0b0ec78fdff80c357111e21bf36450",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "2d5d481c6d5648d117fd7af03decd93bf36b6017de5917e2d212395338961f8f",
+      "lastModified": "2026-12-01T23:32:00.482Z"
     },
     "/urunler/promosyon-oval-govdeli-isikli-usb-bellek": {
       "hash": "0933fe08bbe71c5be743acff986f3fa6d0ca483b1e991f6768b08d82a0bf6bd8",
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/urunler/promosyon-pamuklu-fileli-sapka-sp-750": {
-      "hash": "f454d6585a8234e8c69dc2e29d6a7d033f8547188034547ae79606f70ec98f14",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "11fde65c2b16f49b45ecfff1c0ea8d255f91291700c0311a1fa573008e683ad6",
+      "lastModified": "2026-12-01T23:32:00.482Z"
     },
     "/urunler/promosyon-pamuklu-sandvic-siper-sapka-sp-700": {
-      "hash": "716d3ab31b3229cf0741fd34780ec3f867e8f80aee999f9630e05982f41ffa71",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "63c69dd85585095ce4110df8c818d84a37d20d06ef2eedd5731346343a59a930",
+      "lastModified": "2026-12-01T23:32:00.482Z"
     },
     "/urunler/promosyon-pamuklu-sapka-sp-650": {
-      "hash": "57da19c21045e5c660cedaccc8d4354916e67fdfb68682d57c3038c5feb2587e",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "2bf06c51287cae582bb90be5cb5be53c7ea35e21dc353e3c4008ea4012ab1bc9",
+      "lastModified": "2026-12-01T23:32:00.482Z"
     },
     "/urunler/promosyon-para-tabagi-pt-100": {
       "hash": "9cc4f49e229465259527ca01106250d049284acef5fd101da28e06a553589ae3",
@@ -2226,8 +2230,8 @@
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/urunler/promosyon-penye-bisiklet-yaka-tshirt-pn-100": {
-      "hash": "874a90a84227f8ee307aa3f20932047055698a23d81890e095b8c074571622ac",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "dd82d0f588cdabf9e92428d47635346d96764644f43f7976d6100735e8a131d3",
+      "lastModified": "2026-12-01T23:32:00.482Z"
     },
     "/urunler/promosyon-plastik-kalem-jell-kalem-pls-117": {
       "hash": "dddeaa754b430b1ddd2e20eb6823e3a2b661c72882f902dced3c66adfbcd2263",
@@ -2446,20 +2450,20 @@
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/urunler/promosyon-plastik-seffaf-kartlik-krt-120": {
-      "hash": "dc1c043ba4b0b57e3856bc169cb2afa7535bb68ca5d99bdb2b63ac51737a7e14",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "f6a6191a33f00c552fd9a5dbbb345f77dfda028ac5f623a43c3061bbf4da5360",
+      "lastModified": "2026-12-01T23:27:43.438Z"
     },
     "/urunler/promosyon-plastik-yoyo-yoyo-140": {
-      "hash": "4bdc1ad98bfae45a8e37c7ea090299275090820fcacddeb211a1341cd37e7bd4",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "bf1ba5a6671a201b2c6eeef68d476c938760f0aace5116f5ac770786a986cd2d",
+      "lastModified": "2026-12-01T23:27:43.438Z"
     },
     "/urunler/promosyon-polo-yaka-tshirt-py-110": {
-      "hash": "19d6ff761a9a426bd5a0a9cbdfeac1eeff9627f46f7178697924df37ec1b1ef9",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "b4cef980494436e6373e48e80680fc4099dedd72920fb0ddfc98969bf8b1eadf",
+      "lastModified": "2026-12-01T23:32:00.482Z"
     },
     "/urunler/promosyon-polyester-sapka-sp-600": {
-      "hash": "17c456105d0323b31aa1ca0f798be696a6ba36dc90b1cb4f59b669bb40dcfe69",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "7ea23c6c3cac115263621f14bb8de5004804790a9dab539e346ae87c1b9fef9e",
+      "lastModified": "2026-12-01T23:32:00.482Z"
     },
     "/urunler/promosyon-porselen-fincan-220ml-pk-140": {
       "hash": "ee77bbc4905c5433a587fc44b035ca7255ceddca62185fe6cf017c4d1bb4b5af",
@@ -2482,16 +2486,16 @@
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/urunler/promosyon-powerbank-10000mah-22-5w-hizli-sarj-pb-112": {
-      "hash": "5c1f7c5ec7a36750cfd2df56f77243f5a73750c1ccea39af7d04e113428dfaef",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "d7f75724b874215f7c3fe494bca613ce5cd678eedbca4c3c859bf4fa0c13b274",
+      "lastModified": "2026-12-01T23:48:37.863Z"
     },
     "/urunler/promosyon-powerbank-10000mah-pb-111": {
-      "hash": "0ea3be33842ed4724ab4840b01ded25fad479d2df07596cde95747c94010d95d",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "5e8925c31420afecac7e56f6571a3cd8167dd99960d66888a691af6d508f9d94",
+      "lastModified": "2026-12-01T23:48:37.863Z"
     },
     "/urunler/promosyon-powerbank-10000mah-pb-140": {
-      "hash": "29e7cf65d6553cc3bcbe8667b534c143a38ed41e09ac324c4aef6b89a7232416",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "1ad478fda73a1b263e817da94978ac1a246633baf9a767907b7b587c9ee0f89b",
+      "lastModified": "2026-12-01T23:48:37.863Z"
     },
     "/urunler/promosyon-powerbank-10000mah-pb-150": {
       "hash": "a94c78b5b9d588e989324afc35030044b0251432411522863bd8bf85753b29d9",
@@ -2550,24 +2554,24 @@
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/urunler/promosyon-powerbank-10000mah-wireless-ayakli-standli-pb-120": {
-      "hash": "fe72f2da8a1d7297df016ee10397507fa56c3e8d7fa7d002e97e5bb18d4dd84e",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "da9b77a34b3fa16d09660c01152b12a173e1b7902afc55f549addb548dffd01a",
+      "lastModified": "2026-12-01T23:48:37.863Z"
     },
     "/urunler/promosyon-powerbank-10000mah-wireless-led-fenerli-pb-115": {
-      "hash": "3b967f971db5e263f4b352bdfc661cdfb32dd2ab55948b4e82b1fd149b4a70fa",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "3b0bbb1da9aecf3f3391cd0d4e9091d15d431e7935a8605e7749afaafc4541e1",
+      "lastModified": "2026-12-01T23:48:37.863Z"
     },
     "/urunler/promosyon-powerbank-10000mah-wireless-lightup-logo-pb-130": {
-      "hash": "c4f6fceff3c12db7f5d3c4602383ba329c8d13543853307c65e5e24f474fc530",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "ae6837c8981a24d25d8a8d0d22eb7b7b464c987261dca683e4d97957ee90816d",
+      "lastModified": "2026-12-01T23:48:37.863Z"
     },
     "/urunler/promosyon-powerbank-10000mah-wireless-pb-113": {
-      "hash": "ac65c8678afd78c3a9ca886633a66c2ac8983c0cb7069a34a99a075d3370cbec",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "14d7e1810709f7bdd150cc0ac57bcfc58aed6611769cb16e9d93b3a3e715f63f",
+      "lastModified": "2026-12-01T23:48:37.863Z"
     },
     "/urunler/promosyon-powerbank-20000mah-pb-110": {
-      "hash": "15d608e26f8354281f8df343f8039c5fb5c566d48299530780533f70a00c088c",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "e83aa91a7680baa204be08177ee685d4ce703f71fc93d390f1f76343b76cc811",
+      "lastModified": "2026-12-01T23:48:37.863Z"
     },
     "/urunler/promosyon-powerbank-20000mah-pb-220": {
       "hash": "afe62bc209c8d6dff1330042318512a170be09b8d1e17873646fce8915e122e0",
@@ -2578,8 +2582,8 @@
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/urunler/promosyon-powerbank-20000mah-pb-340": {
-      "hash": "cc409ed3d148fa0de76791fb6c741fce81a5cf97bb383715840f2c7d866ef5cc",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "096645afc9308f194d0404d83c8fbebf2b43879029ff6bda955be266e04df8e3",
+      "lastModified": "2026-12-01T23:07:37.073Z"
     },
     "/urunler/promosyon-powerbank-5000mah-pb-190": {
       "hash": "19a68f8ea10dbbfff2c9dd8045b994160b40ad24a25e0f75679ec0993c772616",
@@ -2594,8 +2598,8 @@
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/urunler/promosyon-powerbank-8000mah-pb-100": {
-      "hash": "5d947ff9e933b43a759dbef9c9ca646edbbc65d101a5553eb2085ce37202d1fd",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "c2dacd7782b9e9ac336990fc73c9ec85c5a5e04a5d474e793f05cd72da3f0227",
+      "lastModified": "2026-12-01T23:07:37.073Z"
     },
     "/urunler/promosyon-powerbank-organizer-6500mah-pb-350": {
       "hash": "7cae086bcd191fb2935c3a347ee6de7e5d802bf05541b214c8e12138b8beb50c",
@@ -2610,12 +2614,12 @@
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/urunler/promosyon-powerbank-organizer-pb-380-6500mah-logolu": {
-      "hash": "7969a1ec4217691974b983447a665bd7818b209d233a7c7d8b120919df647a7a",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "c0a25f95c26a0ebb8c8d5f30568c89b43233a031976869c4b5bfd81b07fccedb",
+      "lastModified": "2026-12-01T23:07:37.073Z"
     },
     "/urunler/promosyon-powerbank-organizer-pb-390-8000mah-isikli-logolu": {
-      "hash": "ea3c524161d5f5fcfa4846a94b183755e3ac2c4c713fb79fb056502b5c6bf1fe",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "609d328567587f4d14d771857d380e27220c43b15cedd9cd846359a55ca181c6",
+      "lastModified": "2026-12-01T23:07:37.073Z"
     },
     "/urunler/promosyon-renkli-yapiskanli-notluk-13x6-gd-250": {
       "hash": "d762b2eee611b60f16431481e4048b8c2ea1016b926a44cbc1ef8b076e5b4272",
@@ -2810,16 +2814,16 @@
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/urunler/promosyon-saten-boyun-aski-ipi-byn-100": {
-      "hash": "e3e05bb98aff285b5efc2f9b94cbfd5bb0d2007da599df1aa8c5fa5a1b66b3fd",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "3ba43960fa6cd37193bd4b93c68d6a4c433a2dc0ac5763c104fde15ab6850264",
+      "lastModified": "2026-12-01T23:27:43.438Z"
     },
     "/urunler/promosyon-seffaf-kalemlik-pu-110": {
       "hash": "fe81d2ac31d8f7ac56b58caa10af9e3ddd467ca81ee520c4d38b784c3f0311f6",
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/urunler/promosyon-seffaf-kup-kagitlik-pu-140": {
-      "hash": "f7e4f0cd0cd5e5e68bc85472de9bf82c63e6c4930ab2c79986676846d5425fc9",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "53517827499a4f667fbc19eac78d8b9f1b850480107a67ccbd5d920e4bd8e3d0",
+      "lastModified": "2026-12-01T23:32:00.482Z"
     },
     "/urunler/promosyon-sekreterlik-23x31-sb-100": {
       "hash": "c9073fa7250697abcbd0d6c5c4a82089bb7de1901662d12190d141d9c61c5ab5",
@@ -2838,8 +2842,8 @@
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/urunler/promosyon-semsiye-sm-100": {
-      "hash": "5948dc3fb9b50505819d0f62bc65d22d3e52cd7df3ee1a341e37d59cbcf3c114",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "5646ef0d762233515d8edbc6a52fff6254b545069fcb6c04ff4d01adc705fe5c",
+      "lastModified": "2026-12-01T23:32:00.482Z"
     },
     "/urunler/promosyon-seramik-kupa-275ml-sk-110": {
       "hash": "993e269fb8a47edd39aed06c6030a5abaf948466761b62941c06217aafa622b4",
@@ -2862,40 +2866,40 @@
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/urunler/promosyon-spiralli-not-defteri-gd-140": {
-      "hash": "b6f6726493673708c101d1931e00de9d8aaaf59a969c2e314df56137c93069d2",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "06c26badaeec598d483639ae55130d987375acab75b65ed81a05fe912326c086",
+      "lastModified": "2026-12-01T23:58:11.963Z"
     },
     "/urunler/promosyon-spiralli-not-defteri-gd-160": {
       "hash": "03a729b84e2fceb402919bdb9b5f79f2d4562a9859089d1b01ea6a3b57325fd4",
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/urunler/promosyon-spiralli-notluk-gd-110": {
-      "hash": "876b086474f445a313e8e02bc40239f52c68d5e6e3ffae7bcba2754cfcb472b4",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "0936ebdcaa051770add75d4f602ce0b965bf589c79bebb0b1bc330ba03a9b171",
+      "lastModified": "2026-12-01T23:58:11.963Z"
     },
     "/urunler/promosyon-spiralli-notluk-gd-120": {
-      "hash": "5082bcff1b734c18b38413bd431c06d8c5728c77baa93cd6e203aac7736f65e1",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "b301b4bcf43cc28e2c7cb68f1087d5681cc4c953ec428a05a56a93edd2d31c08",
+      "lastModified": "2026-12-01T23:58:11.963Z"
     },
     "/urunler/promosyon-spiralli-notluk-gd-210": {
-      "hash": "186230cc139c5d3bd07a6e8c00a39e41e502f4d8e1335206161279aec3f82530",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "9559d2094b04ae2d6cbdb63405bdfdba3e7d5b4d18233d89747c4178d4d58640",
+      "lastModified": "2026-12-01T23:58:11.963Z"
     },
     "/urunler/promosyon-standli-wireless-sarj-pb-410-isikli-logolu": {
-      "hash": "c1f6cd57230f84e5deae54b749f7875e87c415c2231a6734a4f6e5e6c02d719d",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "6caed10ca0ee8c346668e48ee45e0b34e25ed77a76402445f119e9a0a1cc12a0",
+      "lastModified": "2026-12-01T23:07:37.073Z"
     },
     "/urunler/promosyon-t-masa-bayragi-byk-200-cift-banner-masaustu-bayrak": {
       "hash": "796adc231381f3166f10a7cc219a075778d61ef274ce734645d78b854a0e8042",
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/urunler/promosyon-tarihsiz-defter-13x21-td-150": {
-      "hash": "5459419bc56c17d7b271025b7b71b646ac9f939e8bdc06cd7e677dda93a2ae30",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "7f774bea296f708b4ba52aef88ad6c8a29e5fdd8804aa9dba67dc3f4010fa2c6",
+      "lastModified": "2026-12-01T23:32:00.482Z"
     },
     "/urunler/promosyon-tarihsiz-defter-13x21-td-160": {
-      "hash": "bb54604bd6a136ac9951f4672c216827f87039363e9252777aaccb2d3940871c",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "3afc67155c6446f69e574f12a2b875783d79c1b7f2b8537aa24e33e6207d8f3b",
+      "lastModified": "2026-12-01T23:32:00.482Z"
     },
     "/urunler/promosyon-tarihsiz-defter-14x21-td-103": {
       "hash": "c321e323313731bb2d60867066ee061f072def002f2b38fdfae783b2dab4f0d5",
@@ -2958,32 +2962,32 @@
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/urunler/promosyon-tarihsiz-defter-td-165": {
-      "hash": "da6fcf5b2a8223768273f1a6bf7d4e6839e3b319b14994dcffd721f72316ee7d",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "ee95785dfd165bb26576ee17c298ea41e0e1b597ebd354f2f743f2936a083f8b",
+      "lastModified": "2026-12-01T23:32:00.482Z"
     },
     "/urunler/promosyon-tarihsiz-defter-td-170": {
-      "hash": "d72834b8824d4cf3f0c6e5a488e124680370ed55290bb4ee5632c93f8e9e67b2",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "9741c7e4917133892f9cc19337afb7043cfb2bd934f1733eac9e2476b53146d6",
+      "lastModified": "2026-12-01T23:32:00.482Z"
     },
     "/urunler/promosyon-tarihsiz-defter-td-180": {
-      "hash": "8bf9f79934811cdcc967e1a52ff2fa9cf894be4bc8ffaec38df288a5a752c09c",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "ef76a3ec240f2c02061edb116de41895a22d3ac1e514c4884bec587213239357",
+      "lastModified": "2026-12-01T23:32:00.482Z"
     },
     "/urunler/promosyon-tarihsiz-defter-td-190": {
-      "hash": "91aee68a3a7937392e34a0240c0ff76bd1701620ed590c978e7259c0ac982955",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "b8b0a9f7109cf5da2fa52d7ced15807d909f76270652f8ac456deb5b221aa6b2",
+      "lastModified": "2026-12-01T23:32:00.482Z"
     },
     "/urunler/promosyon-tarihsiz-defter-td-195": {
-      "hash": "d3e269e84f5d7eaf6f3a6b809f0b53eb5b56c732761a5b489f07ba62d9ad5ea0",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "745dbc11e2fa3f8315610aa7c046f676380d587292a520f869198c87db28d0af",
+      "lastModified": "2026-12-01T23:32:00.482Z"
     },
     "/urunler/promosyon-tarihsiz-defter-td-196": {
-      "hash": "4ddb276b5ebbb0ccce2340849d0d407ee4ab25074af4403e4508fd05e8728e12",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "722192358ede790ded7ba6d59fb5768ec98aaa7703488b24ff0dd9adedea429a",
+      "lastModified": "2026-12-01T23:32:00.482Z"
     },
     "/urunler/promosyon-tarihsiz-defter-td-200": {
-      "hash": "d0edabe6cc218c1a8869dae381eecd56f3ae1a66685eacf11e8508778bc37a17",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "fe4ce1612b4aa04d6223db958b5f6b5700078825c3f910d657532630d7e0e891",
+      "lastModified": "2026-12-01T23:32:00.482Z"
     },
     "/urunler/promosyon-tarihsiz-defter-td-210": {
       "hash": "c5d538930f21e65ad655008051dbe9c68e1984bd7481afd1337e32be16414f72",
@@ -3094,36 +3098,36 @@
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/urunler/promosyon-tasli-cakmak-cm-160": {
-      "hash": "4af53f9a29e7c89c5a24dc3eda3310713dc5ec2384966f174670d08d82aa70c9",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "856940e0e06c8de797973f930f318d2a83accda553723e1b1ae7f790fc92822c",
+      "lastModified": "2026-12-01T23:20:14.923Z"
     },
     "/urunler/promosyon-tasli-cakmak-cricket-cm-100": {
-      "hash": "cf82e00d7d5ac8725a9e77dc8dbf2daeb4330878f1781a2960758a5933c653e6",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "841eb92380ae1f22a4b9be800fb342a27a08d3a2093ea1effa863078c0cfe2b0",
+      "lastModified": "2026-12-01T23:20:14.923Z"
     },
     "/urunler/promosyon-tasli-siboplu-cakmak-cm-200": {
-      "hash": "0a4b3befd4afae3fb79d145d8ff93954d118df767462d87139995c9cc1b19f36",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "e5aba6473f279a84f8e26c2513836b0c09b8a4dfd804a6aaf7de5f9a0205bc28",
+      "lastModified": "2026-12-01T23:14:27.499Z"
     },
     "/urunler/promosyon-tasli-siboplu-cakmak-cm-450": {
-      "hash": "656a887bd391a4cfde7037a8750aa8a3ab188915d843154f732f1ed94df07c70",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "6d9350a4f0bcd7e97e744f0d726c1e63c0ae055bd6e5cb91dac4062e5bc68b9b",
+      "lastModified": "2026-12-01T23:20:14.923Z"
     },
     "/urunler/promosyon-tasli-siboplu-cakmak-mini-boy-cm-400": {
       "hash": "88b88ec36f4d94fc4481746974a766c01035cc67362f5bf4c9449ca87bf78c68",
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/urunler/promosyon-tekli-kalem-kutusu-ks-350-karton": {
-      "hash": "714e63e1bcff552a323edc28f81e1529115ab4cd3bb8743f853d551f196f9a4c",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "cb6045e6b1e8d4874fb938b20c606e989a8f03e8b551b4b366350fda91dfad4b",
+      "lastModified": "2026-12-01T23:48:37.863Z"
     },
     "/urunler/promosyon-tekli-kalem-kutusu-ks-355": {
       "hash": "b8d2b0ca924bc41e9d2c5f52241a034ff35b9a6e084547c86b4a4190e21ef4e5",
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/urunler/promosyon-tekli-kalem-kutusu-ks-360-luks": {
-      "hash": "4e7163c61c086499dd68c3b5eebfe3a6d8d5de098d95c2a08dc45824b6017754",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "3b77811d5da0e9621dc647ed8a37c58d6774785fb510ddc3dc56d8e342453a88",
+      "lastModified": "2026-12-01T23:48:37.863Z"
     },
     "/urunler/promosyon-tekli-masa-bayragi-byk-110-avrupa-birligi-bayrakli-ofis-tipi": {
       "hash": "0a45bc1162be37e5a4717bff9e93dc169872cfc1f0b6946e2bf5b94cde951e39",
@@ -3170,8 +3174,8 @@
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/urunler/promosyon-telefon-tutuculu-standli-tasli-cakmak-cm-500": {
-      "hash": "e430447260df8521b4929ed29d2f2c30d5e1b58133c4594017565a691b69e376",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "c910b85a3b9f711d9a8c007d675a1003d66732d32b462b00de0fd2000d7b95b9",
+      "lastModified": "2026-12-01T23:20:14.923Z"
     },
     "/urunler/promosyon-termos-1000-ml-dijital-isi-gostergeli-hediye-kutulu-tk-200": {
       "hash": "416421b239dc229702b7d974394085e109b1d5b3045a7936429f0b8b715dc19c",
@@ -3342,28 +3346,28 @@
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/urunler/promosyon-usb-bellek-ub-220": {
-      "hash": "1966015a84e06a0328f3156067a2f2dedb1195a9b9b1eee888eb79654693ef0c",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "3248b31054c092966ad89f3dbd4185c3cffb79cb8e386ef4e54c33808f4e84ea",
+      "lastModified": "2026-12-01T23:58:11.963Z"
     },
     "/urunler/promosyon-usb-bellek-ub-230": {
-      "hash": "4411128def431dd7e4ad9b3c3dee9b81423fc2784843fe88d8fdbcb936a8ed7e",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "3179c111523b8ee693f9946ff86eaac6dd74c5f3583fdcfcaaf87477be0f9167",
+      "lastModified": "2026-12-01T23:58:11.963Z"
     },
     "/urunler/promosyon-usb-bellek-ub-270": {
-      "hash": "2a2be9c5f0fc114d6ca90253ae4311070e2ac760708176f785251c6d82f06e45",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "1beda8cb058d304dae57fe1277aa91cb3aa5d9522eab29a4c2ce7356b159098c",
+      "lastModified": "2026-12-01T23:58:11.963Z"
     },
     "/urunler/promosyon-usb-bellek-ub-280": {
-      "hash": "2e67957ce30db2a65ab8521c3fd35410504765c9acfcd1e92500e81289ba08a7",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "7fae7d77060ece15d2d86a651f468441d57511a74ad6bd119dbb3e1159d48b91",
+      "lastModified": "2026-12-01T23:58:11.963Z"
     },
     "/urunler/promosyon-usb-bellek-ub-460": {
       "hash": "222d57b75e752dfde5ea94bce5df4a3253f6eb6666566bcb9d215ff136a16bd2",
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/urunler/promosyon-uzun-acacak-ac-110": {
-      "hash": "364f818c39daeb1fce705bf613adc3e8690af560d41b3ba148985100052c7699",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "3effd981851a825e392a30aa4b155b5fb1757df01f42dcd2c4eb567016dfccfd",
+      "lastModified": "2026-12-01T23:32:00.482Z"
     },
     "/urunler/promosyon-vip-set-kutusu-vip-470-ozel-kurumsal-hediye-kutusu": {
       "hash": "1ea6a41cfc3f3f879c718b198bda9696ac2e31ecd5485a4d0351cc013150c657",
@@ -3514,44 +3518,44 @@
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/urunler/promosyon-vip-set-vip-370-organizer-defter-kalem-kurumsal-hediye-seti": {
-      "hash": "50deecbf6e4d255bc6b901d47675bc01c042a8e2934f3927767398d73dda9943",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "73cfc4e1e073d56ac329d1ed0c6d2df1ae185b9451ee044f6a0d826aaab0a079",
+      "lastModified": "2026-12-01T23:48:37.863Z"
     },
     "/urunler/promosyon-vip-set-vip-380-ajanda-defter-kalem-kartvizitlik-kurumsal-set": {
-      "hash": "6a57bcd50280e726de77e290ac4fb474401b6c1a11da66de1e8f5b1169d9517c",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "f0a1648ca2fba7d4658bdef92f39023fc53c6abf7e761b156ba33d10b1da5b09",
+      "lastModified": "2026-12-01T23:48:37.863Z"
     },
     "/urunler/promosyon-vip-set-vip-390-defter-kalem-kurumsal-hediye-seti": {
-      "hash": "49bda59d73f671c52a197b9f6da77b832ac9e169bf0f5f1d23823979fad7bd90",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "a47c839ab6d687079feee2c8cff865ee3794fe6e557b3458deb4b37dedcc91ae",
+      "lastModified": "2026-12-01T23:48:37.863Z"
     },
     "/urunler/promosyon-vip-set-vip-400-termo-deri-defter-metal-kalem-kurumsal-hediye-seti": {
-      "hash": "e64f05542fb47f53d379b519d77d342a138feb7829abf234bf08770289aab984",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "861e418e8f61bfb12570c64ffb2838183d3889adf1ee0c81fb8d8d71bd9e0ccf",
+      "lastModified": "2026-12-01T23:48:37.863Z"
     },
     "/urunler/promosyon-vip-set-vip-410-termo-deri-defter-roller-kalem-kurumsal-hediye-seti": {
-      "hash": "054cd6f86d9e19a22f1dd1f8677935e19418bede0d50f692683c7e4b2d9e4c6a",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "3f17d44cf8e6b75acc982201580d9eb3da3e17a20c4cbf385cbcc4ed033f7b89",
+      "lastModified": "2026-12-01T23:48:37.863Z"
     },
     "/urunler/promosyon-vip-set-vip-420-9x14-defter-metal-kalem-kurumsal-hediye-seti": {
-      "hash": "ec59d4736c635e77cac8550e425f16a4e0c38924b8ef126ff9f671d8cc4f058c",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "76d5ce48db87e24246afe2cd113594e071b05109385b989e0add1e2df69a5a02",
+      "lastModified": "2026-12-01T23:48:37.863Z"
     },
     "/urunler/promosyon-vip-set-vip-430-termos-powerbank-speaker-kurumsal-luks-hediye-seti": {
-      "hash": "3604ccb94e65104022c1d69974488df30ee099ad5f850da7516a041a8ec9e5be",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "67b7394955cea451a2936325db07cd1b6a8f4c39e6c62afb2ca6ff40b2431bc9",
+      "lastModified": "2026-12-01T23:48:37.863Z"
     },
     "/urunler/promosyon-vip-set-vip-440-termos-powerbank-speaker-luks-kurumsal-hediye-seti": {
-      "hash": "ff118bd8a8308599ecd0eb547403d8e6f45b3c8ee54c60187d652a6bb55f4c68",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "8ad1c041c24acf4f6d82a87ab00c9640aaafb7047ef550cfce6a18920da0cda7",
+      "lastModified": "2026-12-01T23:48:37.863Z"
     },
     "/urunler/promosyon-vip-set-vip-450-powerbank-defter-kalem-kurumsal-teknolojik-hediye-seti": {
-      "hash": "350dce25fdce4a29322982bcbce272329c4b6a9617a19bc5a9bbf8a0cdf210c3",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "8c47101f22ade8fcd7a397e50c3cb14e095251a44a9fc74315e09ce8e34e6305",
+      "lastModified": "2026-12-01T23:48:37.863Z"
     },
     "/urunler/promosyon-vip-set-vip-460-powerbank-usb-defter-kurumsal-hediye-seti": {
-      "hash": "f3b2cbe1b96f022c081661a8f23d3a2eb68a4de31d7cedcc200551be848353d2",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "2ed6b568274b95081182a7de29f277d4e6436b956b6fd2da224025a576391165",
+      "lastModified": "2026-12-01T23:48:37.863Z"
     },
     "/urunler/promosyon-wireless-sarj-cihazi-tt-477-standli-hizli-sarj": {
       "hash": "bb141fe3208848ccc4cddc60c498dab46ffe4a99478605a45399d4b59ce25772",
@@ -3574,36 +3578,36 @@
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/urunler/promosyon-wireless-sarj-standi-pb-420-15w-typec": {
-      "hash": "e87bbc61593815844282c839f6283dbd4455a35d005b96cf185c399eed0010af",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "ecd890a1e5e4f9237895c35ff675506d4bd623dd7115a4ff0d81ea15ccc8600e",
+      "lastModified": "2026-12-01T23:07:37.073Z"
     },
     "/urunler/promosyon-wireless-stand-set-pb-400-15w-hizli-sarj": {
-      "hash": "131a12eca2628b1779b4711cfd58dd4e3d5a5e62713e74a6bdfc6757ee3cf540",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "c1a3186f8840235591f19bbeb3687c80852e8d9b1d0856bef419470c7b4d9cd7",
+      "lastModified": "2026-12-01T23:07:37.073Z"
     },
     "/urunler/promosyon-wireless-stand-set-pb-425-3lu-15w-typec": {
-      "hash": "a2245b42aeb42b31a48fdbf1f83c3d51c147b85ebdf9e03e3eaaa6faf5300ebb",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "9e471fea1f84de0cee9a45cb79c4564282c99a0027e82d3cea438b8af898b8f3",
+      "lastModified": "2026-12-01T23:07:37.073Z"
     },
     "/urunler/promosyon-wireless-stand-set-pb-430-isikli-logolu-15w": {
-      "hash": "4cde8d1d6e75906fce316a9d9760d5f1b3d1f14ba13871dd96ebaa8a71dd7caf",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "8bd3725b283ef244be0bb4c2bf598dea0b7df0e7e83fb6070384529fe0b13faf",
+      "lastModified": "2026-12-01T23:07:37.073Z"
     },
     "/urunler/promosyon-yaka-isimligi-yk-130": {
-      "hash": "76bb29d1e1063572f92cae2005f161d1ea16afbd0fd3d6fcc6f945e429a73051",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "478d43b2e4d28accde5fba7b3676951469940197993e356920878adfcf147c95",
+      "lastModified": "2026-12-01T23:27:43.438Z"
     },
     "/urunler/promosyon-yelken-bayrak-byk-190-beach-flag-reklam-bayragi": {
       "hash": "7fc7b17bf66aed88edc52e011271ec7218b79dab5b27b51f5bf698de03f1a812",
       "lastModified": "2026-11-22T19:27:49.364Z"
     },
     "/urunler/promosyon-yerli-uretim-polyester-sapka-sp-500": {
-      "hash": "01c8c6a850ca581f4e989e4770bf38c6cdd5407a9cd44f197cacc6c991b783ce",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "3e4d5b3913408de51a082751aa8de48b989ff4f292ea1350162ef8498455114f",
+      "lastModified": "2026-12-01T23:32:00.482Z"
     },
     "/urunler/promosyon-yonca-kalemlik-pu-130": {
-      "hash": "f519f9c31a30308ea98b0755471a52321c0455a6aeb106eaa1cc2b8db053dcae",
-      "lastModified": "2026-11-22T19:27:49.364Z"
+      "hash": "88d273d0f1abb3e528056073e7abd809d1d4da712f66c0e6a0641efbb3907ef3",
+      "lastModified": "2026-12-01T23:32:00.482Z"
     },
     "/urunler/promosyon-yoyo-ve-boyun-aski-ipleri": {
       "hash": "cb742ff9cac928c534eb2da2d117b625e86243413c326f04116effff525d3841",

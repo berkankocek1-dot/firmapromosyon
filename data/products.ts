@@ -7769,6 +7769,53 @@ Promosyon powerbank 10.000 mAh Wireless PB-115 modeli; kablosuz şarj desteği, 
 "availability": "https://schema.org/InStock",
 },
 {
+  id: "p731",
+  slug: "promosyon-magsafe-powerbank-10000mah-pb-116",
+  title: "Promosyon MagSafe Powerbank 10.000 mAh PB-116 | Logo Baskılı",
+  price: 1350,
+  category: "Powerbank",
+  image: "/products/promosyon-powerbank-pb-116.jpg",
+  shortDesc: "10.000 mAh PB-116 MagSafe powerbank, manyetik kablosuz şarj, dijital gösterge ve katlanır stand sunar. Siyah ve beyaz renkler için logo baskılı teklif alın.",
+  longDesc: `
+PB-116, uyumlu telefonlara manyetik olarak tutunan 10.000 mAh kapasiteli bir promosyon powerbank modelidir. Dijital göstergesi powerbank’in kalan şarjını takip etmeyi kolaylaştırır. Siyah ve beyaz renk seçenekleriyle sunulur.
+
+MANYETİK KABLOSUZ ŞARJ VE KATLANIR STAND
+
+Manyetik halka, uyumlu telefonun şarj yüzeyine hizalanmasına yardımcı olur. Katlanır stand, powerbank’i telefonla birlikte masada konumlandırmak için açılabilir. Bir telefon kılıfı kullanıyorsanız manyetik bağlantı ve kablosuz şarj uyumunu siparişten önce kontrol edin.
+
+LOGO BASKILI KURUMSAL SİPARİŞ
+
+PB-116; çalışan karşılama kitleri, müşteri hediyeleri ve fuar promosyonları için değerlendirilebilir. Teklif almak için PB-116 ürün kodunu, istediğiniz adedi, gövde rengini ve logo dosyanızı paylaşın. Baskı yöntemi, logo yerleşimi ve teslim süresi teklif aşamasında netleşir.
+
+ÜRÜN BİLGİLERİ
+
+• Ürün kodu: PB-116
+• Kapasite: 10.000 mAh
+• Şarj: Uyumlu cihazlarla manyetik kablosuz şarj
+• Gövde: Dijital şarj göstergesi ve katlanır stand
+• Renk seçenekleri: Siyah ve beyaz
+• Minimum sipariş: 10 adet
+`,
+  faq: [
+    {
+      "q": "PB-116 powerbank kaç mAh?",
+      "a": "PB-116’nın batarya kapasitesi 10.000 mAh’tir."
+    },
+    {
+      "q": "PB-116 hangi telefonlarla manyetik şarj yapar?",
+      "a": "Manyetik tutunma ve kablosuz şarj için uyumlu bir telefon gerekir. Telefon kılıfı kullanıyorsanız kılıfın uyumluluğunu da kontrol edin."
+    },
+    {
+      "q": "PB-116’nın standı ve şarj göstergesi var mı?",
+      "a": "Evet. Katlanır stand telefonu masada konumlandırmaya yardımcı olur. Dijital ekran powerbank’in kalan şarjını gösterir."
+    },
+    {
+      "q": "PB-116 için minimum sipariş kaç adet ve baskı dahil mi?",
+      "a": "Minimum sipariş 10 adettir. Listelenen birim fiyat baskı hariçtir. Logo uygulaması, adet ve renk seçimine göre ayrıca tekliflendirilir."
+    }
+  ],
+},
+{
   id: "p84",
 
   slug: "promosyon-powerbank-10000mah-wireless-ayakli-standli-pb-120",
@@ -8094,6 +8141,7 @@ Promosyon powerbank 10.000 mAh Wireless PB-130 modeli; kablosuz şarj desteği, 
   id: "p86",
 
   slug: "promosyon-powerbank-10000mah-pb-140",
+  price: 1406,
 
   title:
     "Promosyon Powerbank 10.000 mAh PB-140 | 15W Kablosuz Şarj",
@@ -9595,7 +9643,7 @@ Promosyon metal kalem MK-190 ile markanızı kaliteli, şık ve prestijli bir pr
   title:
     "Promosyon Dikişli Defter GD-100 | 12,5 x 20 cm Kraft Kapak",
 
-  price: 44.8,
+  price: 34,
 
   category: "Geri Dönüşümlü Ürünler",
 
@@ -9891,7 +9939,7 @@ Promosyon metal kalem MK-190 ile markanızı kaliteli, şık ve prestijli bir pr
 
   title: "Promosyon Yerli Üretim Polyester Şapka ŞP-500 | Logo Baskılı Promosyon Şapka",
 
-  price: 57,
+  price: 60,
   category: "Promosyon Şapka",
 
   image: "/products/promosyon-yerli-uretim-polyester-sapka-sp-500-v2.jpg",
@@ -10029,7 +10077,7 @@ Promosyon ahşap masa seti AH-100 modeli; telefon standı, kalemlik bölmesi, ka
   title:
     "Promosyon Penye Bisiklet Yaka Tişört PN-100 | Logo Baskılı Promosyon Tişört",
 
-  price: 170,
+  price: 185,
 
   category: "Promosyon Tişört",
 
@@ -14586,7 +14634,7 @@ Promosyon metal kalem MK-350 ile markanızı fonksiyonel, modern ve dikkat çeki
   title:
     "Promosyon Yerli Üretim Polyester Şapka ŞP-600 | Logo Baskılı Promosyon Şapka",
 
-  price: 57,
+  price: 60,
 
   category: "Promosyon Şapka",
 
@@ -14606,7 +14654,7 @@ Promosyon metal kalem MK-350 ile markanızı fonksiyonel, modern ve dikkat çeki
   title:
     "Promosyon Yerli Üretim Pamuklu Şapka ŞP-650 | Logo Baskılı Promosyon Şapka",
 
-  price: 100,
+  price: 105,
 
   category: "Promosyon Şapka",
 
@@ -14626,7 +14674,7 @@ Promosyon metal kalem MK-350 ile markanızı fonksiyonel, modern ve dikkat çeki
   title:
     "Promosyon Yerli Üretim Pamuklu Sandviç Siper Şapka ŞP-700 | Logo Baskılı Promosyon Şapka",
 
-  price: 105,
+  price: 115,
 
   category: "Promosyon Şapka",
 
@@ -14646,7 +14694,7 @@ Promosyon metal kalem MK-350 ile markanızı fonksiyonel, modern ve dikkat çeki
   title:
     "Promosyon Polo Yaka Tişört PY-110 | Logo Baskılı Promosyon Tişört",
 
-  price: 375,
+  price: 420,
 
   category: "Promosyon Tişört",
 
@@ -22249,7 +22297,7 @@ Toplu sipariş teklifi için ürün kodunu, adedi, tercih ettiğiniz rengi ve lo
   id: "p290",
   slug: "promosyon-bardak-altligi-ba-650",
   title: "Promosyon Bardak Altlığı BA-650",
-  price: 11,
+  price: 15,
   category: "İmalat Ürünler",
   image: "/products/promosyon-bardak-altligi-ba-650.jpg",
   shortDesc: "BA-650 bardak altlığı, 8,9 x 8,9 cm ölçüsünde ofset ve dijital baskı seçeneğiyle sunulur. Kafe masaları, ofis ikramları ve tanıtım etkinlikleri için değerlendirilebilir.",
@@ -22282,7 +22330,7 @@ Toplu sipariş teklifi için ürün kodunu, adedi, tercih ettiğiniz rengi ve lo
   id: "p293",
   slug: "promosyon-mouse-pad-mp-600",
   title: "Promosyon Mouse Pad MP-600",
-  price: 45,
+  price: 50,
   category: "İmalat Ürünler",
   image: "/products/promosyon-mouse-pad-mp-600.jpg",
   shortDesc: "MP-600 mouse pad, 18 x 22 cm ölçüsüyle ofis masalarında logo veya kampanya tasarımına yer verir. Ofset ve dijital baskı seçenekleriyle özel üretim olarak sunulur.",
@@ -22293,7 +22341,7 @@ Toplu sipariş teklifi için ürün kodunu, adedi, tercih ettiğiniz rengi ve lo
   id: "p294",
   slug: "promosyon-bilek-destekli-mouse-pad-mp-650",
   title: "Promosyon Bilek Destekli Mouse Pad MP-650",
-  price: 60,
+  price: 50,
   category: "İmalat Ürünler",
   image: "/products/promosyon-mouse-pad-mp-650.jpg",
   shortDesc: "MP-650, bilek desteğini 18 x 22 cm mouse pad formuyla birleştirir. Çalışan dağıtımları ve ofis kampanyaları için ofset veya dijital tasarımla hazırlanabilir.",
@@ -32493,7 +32541,7 @@ Promosyon tarihsiz defter TD-200, ekonomik fiyatı, termo deri kapak yapısı ve
       a: "Minimum sipariş miktarı; baskı yöntemi, renk seçimi ve üretim planına göre değişebilir. Net adet bilgisi teklif aşamasında paylaşılır.",
     },
   ],
-  price: 114
+  price: 115
 },
 {
   id: "p454",
@@ -44305,11 +44353,12 @@ Marka prestij artırma çalışmaları
 {
   id: "p649",
   slug: "promosyon-vip-set-vip-460-powerbank-usb-defter-kurumsal-hediye-seti",
+  price: 810,
   title: "Promosyon VIP Set VIP-460 | Defter ve Roller Kalemli Kurumsal Hediye Seti",
   category: "VIP Ürünler",
   image: "/products/promosyon-vip-set-vip-460-v2.jpg",
   shortDesc: "Promosyon VIP set VIP-460; Metal roller kalem, 14,5 x 21 cm termo deri defter. Kurumsal hediye çalışmaları için set ve logo teklifi alabilirsiniz.",
-  longDesc: "Promosyon VIP set VIP-460, iş hayatında kullanılabilecek ürünleri aynı sunumda bir araya getiren kurumsal hediye seçeneğidir. Yönetici, çalışan ve müşteri hediyesi çalışmalarında set içeriği ve kullanım ihtiyacına göre değerlendirilebilir.\n\nSET İÇERİĞİ\n\n• Metal roller kalem\n• 14,5 x 21 cm termo deri defter\n\nTEKNİK BİLGİLER\n\nModel: VIP-460\nKategori: VIP Ürünler\nKutu Ölçüsü: 22,5 x 22,6 x 5 cm\n\nSetteki ürünlerin ölçü, kapasite ve malzeme bilgileri yukarıdaki içerikte belirtilmiştir. Şarj uyumluluğu, baskı alanları ve ambalaj ayrıntıları sipariş öncesinde kullanım ihtiyacına göre değerlendirilir.\n\nRENK VE STOK\n\nRenk, stok ve siparişe uygunluk teklif aşamasında teyit edilir. Görseldeki renk ve yerleşim, logo çalışması ve sipariş kapsamıyla birlikte değerlendirilir.\n\nLOGO UYGULAMASI\n\nLogo uygulamasının yöntemi, alanı ve bedeli set içindeki ürünlerin yüzeyine ve logo tasarımına göre teklif aşamasında belirlenir.\n\nSİPARİŞ VE FİYAT BİLGİSİ\n\nSipariş için ürün kodunu, adedi, renk tercihinizi ve logo dosyanızı iletebilirsiniz. Güncel stok, minimum sipariş adedi, baskı bedeli ve teslim süresi teklif aşamasında netleştirilir. Bu model için sayısal liste fiyatı belirtilmemiştir; güncel fiyat için teklif alın.",
+  longDesc: "Promosyon VIP set VIP-460, iş hayatında kullanılabilecek ürünleri aynı sunumda bir araya getiren kurumsal hediye seçeneğidir. Yönetici, çalışan ve müşteri hediyesi çalışmalarında set içeriği ve kullanım ihtiyacına göre değerlendirilebilir.\n\nSET İÇERİĞİ\n\n• Metal roller kalem\n• 14,5 x 21 cm termo deri defter\n\nTEKNİK BİLGİLER\n\nModel: VIP-460\nKategori: VIP Ürünler\nKutu Ölçüsü: 22,5 x 22,6 x 5 cm\n\nSetteki ürünlerin ölçü, kapasite ve malzeme bilgileri yukarıdaki içerikte belirtilmiştir. Şarj uyumluluğu, baskı alanları ve ambalaj ayrıntıları sipariş öncesinde kullanım ihtiyacına göre değerlendirilir.\n\nRENK VE STOK\n\nRenk, stok ve siparişe uygunluk teklif aşamasında teyit edilir. Görseldeki renk ve yerleşim, logo çalışması ve sipariş kapsamıyla birlikte değerlendirilir.\n\nLOGO UYGULAMASI\n\nLogo uygulamasının yöntemi, alanı ve bedeli set içindeki ürünlerin yüzeyine ve logo tasarımına göre teklif aşamasında belirlenir.\n\nSİPARİŞ VE FİYAT BİLGİSİ\n\nSipariş için ürün kodunu, adedi, renk tercihinizi ve logo dosyanızı iletebilirsiniz. Güncel stok, minimum sipariş adedi, baskı bedeli ve teslim süresi teklif aşamasında netleştirilir. Listelenen birim fiyat baskı ve KDV hariçtir.",
   faq: [{"q":"VIP-460 setinin içerisinde hangi ürünler bulunur?","a":"Metal roller kalem; 14,5 x 21 cm termo deri defter."},{"q":"VIP-460 setinin kutu ve ölçü bilgileri nedir?","a":"Kutu ölçüsü 22,5 x 22,6 x 5 cm. Set içindeki ürünlerin ölçü ve kapasite bilgileri ürün açıklamasında yer almaktadır. Belirtilmeyen ambalaj ayrıntıları sipariş öncesinde teyit edilir."},{"q":"VIP-460 hangi renk seçenekleriyle sunulur?","a":"Renk, stok ve siparişe uygunluk teklif aşamasında teyit edilir. Görseldeki renk ve yerleşim, logo çalışması ve sipariş kapsamıyla birlikte değerlendirilir."},{"q":"VIP-460 setine firma logosu uygulanabilir mi?","a":"Logo uygulamasının yöntemi, alanı ve bedeli set içindeki ürünlerin yüzeyine ve logo tasarımına göre teklif aşamasında belirlenir."},{"q":"VIP-460 seti kişiselleştirilebilir mi?","a":"Logo tasarımı ve ürün yerleşimi için teklif alabilirsiniz. İçerik değişikliği, uyumluluk ve ek maliyetler sipariş öncesinde ayrıca değerlendirilir."},{"q":"VIP-460 için toplu sipariş nasıl verilir?","a":"Sipariş için ürün kodunu, adedi, renk tercihinizi ve logo dosyanızı iletebilirsiniz. Güncel stok, minimum sipariş adedi, baskı bedeli ve teslim süresi teklif aşamasında netleştirilir."}]
 },
 {
@@ -46361,11 +46410,12 @@ Promosyon Seramik Kupa 275 ml SK-110 modeli; kaliteli seramik gövdesi, süblima
 {
   "id": "p691",
   "slug": "promosyon-kalem-seti-ks-280",
+  "price": 820,
   "title": "Promosyon Kalem Seti KS-280 | Kurumsal Hediye",
   "category": "Kalem Setleri",
   "image": "/products/promosyon-kalem-seti-ks-280-v2.jpg",
   "shortDesc": "KS-280 promosyon kalem seti, kurumsal hediyeler ve müşteri tanıtım çalışmaları için değerlendirilebilir. Set içeriği, logo uygulaması ve güncel fiyat için teklif alın.",
-  "longDesc": "Promosyon kalem seti KS-280, kurumsal hediye ve tanıtım çalışmalarında değerlendirilebilecek bir modeldir. Müşteri ziyaretleri, bayi toplantıları ve etkinlik dağıtımları için bilgi talep edilebilir.\n\nÜRÜN BİLGİSİ\n\nModel: KS-280\nÜrün Tipi: Promosyon Kalem Seti\nKategori: Kalem Setleri\n\nFİYAT VE SİPARİŞ\n\nBu model için sabit liste fiyatı gösterilmez. Sipariş adedi ve istenen uygulama bilgisiyle teklif hazırlanır.\n\nSet içeriği, malzeme, ölçü, renk ve uygulanabilecek baskı yöntemi sipariş öncesinde netleştirilir. Logo dosyanızı ve adet bilgisini teklif talebinde paylaşabilirsiniz.",
+  "longDesc": "Promosyon kalem seti KS-280, kurumsal hediye ve tanıtım çalışmalarında değerlendirilebilecek bir modeldir. Müşteri ziyaretleri, bayi toplantıları ve etkinlik dağıtımları için bilgi talep edilebilir.\n\nÜRÜN BİLGİSİ\n\nModel: KS-280\nÜrün Tipi: Promosyon Kalem Seti\nKategori: Kalem Setleri\n\nFİYAT VE SİPARİŞ\n\nListelenen birim fiyat baskı ve KDV hariçtir. Sipariş adedi ve istenen uygulama bilgisiyle teklif hazırlanır.\n\nSet içeriği, malzeme, ölçü, renk ve uygulanabilecek baskı yöntemi sipariş öncesinde netleştirilir. Logo dosyanızı ve adet bilgisini teklif talebinde paylaşabilirsiniz.",
   "faq": [
     {
       "q": "KS-280 için fiyat nasıl alınır?",
@@ -46388,11 +46438,12 @@ Promosyon Seramik Kupa 275 ml SK-110 modeli; kaliteli seramik gövdesi, süblima
 {
   "id": "p692",
   "slug": "promosyon-kalem-seti-ks-300",
+  "price": 840,
   "title": "Promosyon Kalem Seti KS-300 | Kurumsal Hediye",
   "category": "Kalem Setleri",
   "image": "/products/promosyon-kalem-seti-ks-300-v2.jpg",
   "shortDesc": "KS-300 promosyon kalem seti, kurumsal hediyeler ve müşteri tanıtım çalışmaları için değerlendirilebilir. Set içeriği, logo uygulaması ve güncel fiyat için teklif alın.",
-  "longDesc": "Promosyon kalem seti KS-300, kurumsal hediye ve tanıtım çalışmalarında değerlendirilebilecek bir modeldir. Müşteri ziyaretleri, bayi toplantıları ve etkinlik dağıtımları için bilgi talep edilebilir.\n\nÜRÜN BİLGİSİ\n\nModel: KS-300\nÜrün Tipi: Promosyon Kalem Seti\nKategori: Kalem Setleri\n\nFİYAT VE SİPARİŞ\n\nBu model için sabit liste fiyatı gösterilmez. Sipariş adedi ve istenen uygulama bilgisiyle teklif hazırlanır.\n\nSet içeriği, malzeme, ölçü, renk ve uygulanabilecek baskı yöntemi sipariş öncesinde netleştirilir. Logo dosyanızı ve adet bilgisini teklif talebinde paylaşabilirsiniz.",
+  "longDesc": "Promosyon kalem seti KS-300, kurumsal hediye ve tanıtım çalışmalarında değerlendirilebilecek bir modeldir. Müşteri ziyaretleri, bayi toplantıları ve etkinlik dağıtımları için bilgi talep edilebilir.\n\nÜRÜN BİLGİSİ\n\nModel: KS-300\nÜrün Tipi: Promosyon Kalem Seti\nKategori: Kalem Setleri\n\nFİYAT VE SİPARİŞ\n\nListelenen birim fiyat baskı ve KDV hariçtir. Sipariş adedi ve istenen uygulama bilgisiyle teklif hazırlanır.\n\nSet içeriği, malzeme, ölçü, renk ve uygulanabilecek baskı yöntemi sipariş öncesinde netleştirilir. Logo dosyanızı ve adet bilgisini teklif talebinde paylaşabilirsiniz.",
   "faq": [
     {
       "q": "KS-300 için fiyat nasıl alınır?",

@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
-import { products } from "@/data/products";
+import { visibleProducts as products } from "@/data/productVisibility";
 import CakmakProductGrid from "./CakmakProductGrid";
 import { sortProductsByCode } from "@/data/productSorting";
 
