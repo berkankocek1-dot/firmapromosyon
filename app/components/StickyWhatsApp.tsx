@@ -1,7 +1,8 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
+import { getProductWhatsAppHref, getWhatsAppHref } from "../urunler/productWhatsApp";
 
 declare global {
   interface Window {
@@ -11,42 +12,31 @@ declare global {
 
 export default function StickyWhatsApp() {
   const pathname = usePathname();
-  const number = "905350509128";
-
-  const [productTitle, setProductTitle] = useState("");
+  const productPath = pathname?.match(/^\/urunler\/[^/]+\/?$/)?.[0];
+  const [product, setProduct] = useState<{ pathname: string; title: string }>();
 
   useEffect(() => {
-    if (typeof document === "undefined") return;
+    if (!productPath) return;
 
-    const isProductPage = pathname?.startsWith("/urunler/");
+    const frame = requestAnimationFrame(() => {
+      const title = document.querySelector("h1")?.textContent?.trim();
+      if (title) setProduct({ pathname: productPath, title });
+    });
 
-    if (isProductPage) {
-      const h1 = document.querySelector("h1");
-      const title = h1?.textContent?.trim();
+    return () => cancelAnimationFrame(frame);
+  }, [productPath]);
 
-      if (title) {
-        setProductTitle(title);
-      }
-    }
-  }, [pathname]);
-
-  const text = useMemo(() => {
-    if (pathname?.startsWith("/urunler/") && productTitle) {
-      return `Merhaba, ${productTitle} ürünü hakkında teklif almak istiyorum.`;
-    }
-
-    return "Merhaba, promosyon ürünleri için teklif almak istiyorum.";
-  }, [pathname, productTitle]);
-
-  const href = `https://wa.me/${number}?text=${encodeURIComponent(text)}`;
-
+  const productTitle = product?.pathname === productPath ? product?.title : undefined;
+  const href = productPath
+    ? getProductWhatsAppHref(productPath, productTitle)
+    : getWhatsAppHref("Merhaba, promosyon ürünleri için teklif almak istiyorum.");
   const handleClick = () => {
     if (typeof window !== "undefined") {
       window.dataLayer = window.dataLayer || [];
       window.dataLayer.push({
         event: "whatsapp_click",
         event_category: "engagement",
-        event_label: pathname?.startsWith("/urunler/")
+        event_label: productPath
           ? "product_sticky_whatsapp_button"
           : "sticky_whatsapp_button",
         product_name: productTitle || null,

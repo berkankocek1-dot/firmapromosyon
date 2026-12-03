@@ -7,7 +7,7 @@ import { products } from "@/data/products";
 import { isProductVisible } from "@/data/productVisibility";
 import { getCategoryLandingHref } from "@/data/categoryLandingPages";
 import { getProductPriceNote } from "../productPriceNotes";
-const SITE_URL = "https://www.firmapromosyon.com";
+import { getProductWhatsAppHref, SITE_URL } from "../productWhatsApp";
 type PageProps = {
     params: Promise<{
         slug: string;
@@ -89,6 +89,7 @@ export default async function ProductPage({ params }: PageProps) {
         return notFound();
     const productCode = product.title.match(/\b[A-ZÇĞİÖŞÜ]{1,6}\s*-\s*\d+[A-Z0-9]*(?:-\d+)?\b/i)?.[0].replace(/\s+/g, "");
     const productUrl = `${SITE_URL}/urunler/${product.slug}`;
+    const whatsappHref = getProductWhatsAppHref(`/urunler/${product.slug}`, product.title);
     const categoryHref = getCategoryHref(product.category);
     const categoryProducts = products.filter((item) => item.category === product.category && (item.slug === product.slug || isProductVisible(item)));
     const currentProductIndex = categoryProducts.findIndex((item) => item.slug === product.slug);
@@ -212,7 +213,7 @@ export default async function ProductPage({ params }: PageProps) {
             </div>)}
 
           <div className="mt-6 grid gap-3 sm:grid-cols-2">
-            <Link href={`https://wa.me/905350509128?text=${encodeURIComponent(`Merhaba, bu ürün için teklif almak istiyorum:\n${product.title}\nhttps://www.firmapromosyon.com/urunler/${product.slug}`)}`} target="_blank" rel="noopener noreferrer" className={"inline-flex min-h-12 items-center justify-center rounded-xl bg-green-700 px-4 py-3 text-center text-sm font-semibold leading-6 text-white transition hover:bg-green-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-green-700"}>
+            <Link href={whatsappHref} target="_blank" rel="noopener noreferrer" className={"inline-flex min-h-12 items-center justify-center rounded-xl bg-green-700 px-4 py-3 text-center text-sm font-semibold leading-6 text-white transition hover:bg-green-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-green-700"}>
               WhatsApp’tan Hızlı Teklif Al
             </Link>
             <Link href={`/kurumsal-teklif-al?product=${encodeURIComponent(product.slug)}`} className="inline-flex min-h-12 items-center justify-center rounded-xl border border-gray-300 bg-white px-4 py-3 text-center text-sm font-semibold leading-6 text-gray-900 transition hover:bg-gray-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-black">
@@ -290,7 +291,7 @@ export default async function ProductPage({ params }: PageProps) {
         </p>
 
         <div className="mx-auto mt-6 grid max-w-xl gap-3 sm:grid-cols-2">
-            <Link href={`https://wa.me/905350509128?text=${encodeURIComponent(`Merhaba, bu ürün için teklif almak istiyorum:\n${product.title}\nhttps://www.firmapromosyon.com/urunler/${product.slug}`)}`} target="_blank" rel="noopener noreferrer" className={"inline-flex min-h-12 items-center justify-center rounded-xl bg-green-700 px-4 py-3 text-center text-sm font-semibold leading-6 text-white transition hover:bg-green-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-green-700"}>
+            <Link href={whatsappHref} target="_blank" rel="noopener noreferrer" className={"inline-flex min-h-12 items-center justify-center rounded-xl bg-green-700 px-4 py-3 text-center text-sm font-semibold leading-6 text-white transition hover:bg-green-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-green-700"}>
               WhatsApp’tan Hızlı Teklif Al
             </Link>
             <Link href={`/kurumsal-teklif-al?product=${encodeURIComponent(product.slug)}`} className="inline-flex min-h-12 items-center justify-center rounded-xl border border-gray-300 bg-white px-4 py-3 text-center text-sm font-semibold leading-6 text-gray-900 transition hover:bg-gray-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-black">
