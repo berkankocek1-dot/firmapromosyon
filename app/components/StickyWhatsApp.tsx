@@ -2,13 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { usePathname } from "next/navigation";
-import { getProductWhatsAppHref, getWhatsAppHref } from "../urunler/productWhatsApp";
-
-declare global {
-  interface Window {
-    dataLayer?: Array<Record<string, unknown>>;
-  }
-}
+import { getProductWhatsAppHref, getWhatsAppHref, trackWhatsAppClick } from "../urunler/productWhatsApp";
 
 export default function StickyWhatsApp() {
   const pathname = usePathname();
@@ -31,19 +25,11 @@ export default function StickyWhatsApp() {
     ? getProductWhatsAppHref(productPath, productTitle)
     : getWhatsAppHref("Merhaba, promosyon ürünleri için teklif almak istiyorum.");
   const handleClick = () => {
-    if (typeof window !== "undefined") {
-      window.dataLayer = window.dataLayer || [];
-      window.dataLayer.push({
-        event: "whatsapp_click",
-        event_category: "engagement",
-        event_label: productPath
-          ? "product_sticky_whatsapp_button"
-          : "sticky_whatsapp_button",
-        product_name: productTitle || null,
-        page_path: pathname,
-        value: 1,
-      });
-    }
+    trackWhatsAppClick(
+      productPath ? "product_sticky_whatsapp_button" : "sticky_whatsapp_button",
+      pathname,
+      productTitle,
+    );
   };
 
   return (
