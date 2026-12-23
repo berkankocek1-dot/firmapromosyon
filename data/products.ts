@@ -6920,7 +6920,7 @@ id: "p71",
 slug: "promosyon-duvar-saati-35cm-metal-kasa-ds-110",
 title:
     "Promosyon Duvar Saati DS-110 | 35 cm Logo Baskılı Alüminyum Metal Kasa Duvar Saati",
-price: 670,
+price: 720,
 category: "Duvar Saatleri",
 "image": "/products/promosyon-duvar-saati-ds-110-v2.jpg",
 "shortDesc": "Promosyon duvar saati DS-110, 35 cm çapı, alüminyum metal kasa yapısı, mineral cam koruması ve logo baskıya uygun geniş kadranı ile kurumsal promosyon ürünleri arasında öne çıkan kaliteli duvar saati modellerinden biridir.",
@@ -7263,6 +7263,7 @@ category: "Duvar Saatleri",
 },
 {
   id: "p80",
+  price: 1468,
 
   slug: "promosyon-powerbank-10000mah-pb-111",
 
@@ -8187,6 +8188,7 @@ Promosyon powerbank 10.000 mAh Wireless PB-130 modeli; kablosuz şarj desteği, 
 },
 {
 id: "p87",
+price: 730,
 slug: "promosyon-powerbank-10000mah-pb-150",
 category: "Powerbank",
 "title": "Promosyon Powerbank 10.000 mAh PB-150 | Çift USB Çıkışlı",
@@ -11993,11 +11995,12 @@ Promosyon anahtarlık AN-130, modern metal yüzeyi, lazer baskıya uygun yapıs�
 },
 {
 id: "p166",
+price: 34,
 slug: "promosyon-anahtarlik-an-160",
 category: "Anahtarlık",
 "title": "Promosyon Açacaklı Anahtarlık AN-160 | Alüminyum Lazer Baskılı",
 "shortDesc": "AN-160 promosyon açacaklı anahtarlık; 1 x 8,5 cm ölçüsünde alüminyum bir modeldir. Tek yön lazer baskıyla logo uygulaması yapılabilir. Toplu sipariş ve güncel fiyat için teklif alın.",
-"longDesc": "Alüminyum Açacaklı Promosyon Anahtarlık AN-160\n\nAN-160, anahtarlık ile şişe açacağı işlevini aynı üründe buluşturan alüminyum bir promosyon modelidir. 1 x 8,5 cm ölçüsündeki ürün, tek yön lazer uygulamasına uygundur. Güncel görselinde renkli gövde, anahtar halkası ve açacak bölümü birlikte görülür.\n\nAÇACAK İŞLEVİYLE GÜNLÜK KULLANIM\n\nAnahtarlarla birlikte taşınabilen bu model, açacak özelliği bulunan bir promosyon ürünü arayan işletmeler için değerlendirilebilir. Tasarım seçimi yapılırken hem anahtarlık olarak kullanılacağı hem de açacak bölümünün işlevi dikkate alınabilir.\n\nTEK YÖN LAZER LOGO UYGULAMASI\n\nAN-160 üzerinde logo, marka adı veya kısa bir kurumsal ifade için tek yön lazer çalışması planlanabilir. Ürünün toplam ölçüsü baskı alanını belirtmez. Uygulanabilir alan ve tasarımın yerleşimi, logo dosyası incelenerek sipariş öncesinde netleştirilir. Küçük yazılarla yüzeyi doldurmak yerine sade bir yerleşim tercih edilebilir.\n\nKİMLER VE HANGİ MESLEK GRUPLARI İÇİN UYGUN?\n\n• İçecek dağıtıcıları: Bayi ve satış noktalarına yönelik tanıtım çalışmaları için\n• Kafe ve restoran işletmecileri: Marka adıyla hazırlanacak müşteri hediyeleri için\n• Organizasyon firmaları: Etkinliklerde dağıtılacak işlevsel promosyonlar için\n• Kamp ve açık hava ürünleri satıcıları: Müşteri hediye kampanyaları için\n• Satış ve pazarlama ekipleri: Fuar, bayi ziyareti ve lansman planları için\n\nTEKNİK ÖZELLİKLER\n\n• Model: AN-160\n• Ürün türü: Açacaklı promosyon anahtarlık\n• Malzeme: Alüminyum\n• Ürün ölçüsü: 1 x 8,5 cm\n• Baskı yöntemi: Lazer\n• Uygulama yönü: Tek yön\n• Ek işlev: Şişe açacağı\n\nSİPARİŞ VE FİYAT TEKLİFİ\n\nAN-160 için güncel fiyat teklif ile paylaşılır. Sipariş adedi, logo uygulaması ve teslimat detayları birlikte değerlendirilir. Teklif talebinizde istediğiniz miktarı, logo dosyanızı ve ihtiyaç duyduğunuz teslim tarihini belirtebilirsiniz. Siparişe uygun renk seçenekleri de bu aşamada netleştirilir.",
+"longDesc": "Alüminyum Açacaklı Promosyon Anahtarlık AN-160\n\nAN-160, anahtarlık ile şişe açacağı işlevini aynı üründe buluşturan alüminyum bir promosyon modelidir. 1 x 8,5 cm ölçüsündeki ürün, tek yön lazer uygulamasına uygundur. Güncel görselinde renkli gövde, anahtar halkası ve açacak bölümü birlikte görülür.\n\nAÇACAK İŞLEVİYLE GÜNLÜK KULLANIM\n\nAnahtarlarla birlikte taşınabilen bu model, açacak özelliği bulunan bir promosyon ürünü arayan işletmeler için değerlendirilebilir. Tasarım seçimi yapılırken hem anahtarlık olarak kullanılacağı hem de açacak bölümünün işlevi dikkate alınabilir.\n\nTEK YÖN LAZER LOGO UYGULAMASI\n\nAN-160 üzerinde logo, marka adı veya kısa bir kurumsal ifade için tek yön lazer çalışması planlanabilir. Ürünün toplam ölçüsü baskı alanını belirtmez. Uygulanabilir alan ve tasarımın yerleşimi, logo dosyası incelenerek sipariş öncesinde netleştirilir. Küçük yazılarla yüzeyi doldurmak yerine sade bir yerleşim tercih edilebilir.\n\nKİMLER VE HANGİ MESLEK GRUPLARI İÇİN UYGUN?\n\n• İçecek dağıtıcıları: Bayi ve satış noktalarına yönelik tanıtım çalışmaları için\n• Kafe ve restoran işletmecileri: Marka adıyla hazırlanacak müşteri hediyeleri için\n• Organizasyon firmaları: Etkinliklerde dağıtılacak işlevsel promosyonlar için\n• Kamp ve açık hava ürünleri satıcıları: Müşteri hediye kampanyaları için\n• Satış ve pazarlama ekipleri: Fuar, bayi ziyareti ve lansman planları için\n\nTEKNİK ÖZELLİKLER\n\n• Model: AN-160\n• Ürün türü: Açacaklı promosyon anahtarlık\n• Malzeme: Alüminyum\n• Ürün ölçüsü: 1 x 8,5 cm\n• Baskı yöntemi: Lazer\n• Uygulama yönü: Tek yön\n• Ek işlev: Şişe açacağı\n\nSİPARİŞ VE FİYAT TEKLİFİ\n\nGösterilen birim fiyata KDV ve baskı bedeli dahil değildir. Sipariş adedi, logo uygulaması ve teslimat detayları birlikte değerlendirilir. Teklif talebinizde istediğiniz miktarı, logo dosyanızı ve ihtiyaç duyduğunuz teslim tarihini belirtebilirsiniz. Siparişe uygun renk seçenekleri de bu aşamada netleştirilir.",
 "faq": [
   {
     "q": "AN-160 anahtarlığın malzemesi nedir?",
@@ -13367,7 +13370,7 @@ Promosyon metal kalem MK-270 ile markanızı yenilikçi, kullanışlı ve dikkat
   slug: "promosyon-metal-kalem-mk-280",
   title:
     "Promosyon Metal Kalem MK-280 | Altın Detaylı Logo Baskılı Premium Metal Kalem",
-  price: 34.8,
+  price: 44,
   category: "Kalem",
   image: "/products/promosyon-metal-kalem-mk-280.jpg",
   gallery: ["/products/promosyon-metal-kalem-mk-280.jpg"],
@@ -20456,6 +20459,7 @@ Promosyon kalem USB bellek UB-200, kalem ve USB bellek fonksiyonunu bir arada su
 },
 {
 id: "p263",
+price: 1546,
 slug: "promosyon-powerbank-10000mah-pb-160",
 category: "Powerbank",
 "title": "Promosyon Standlı Powerbank 10.000 mAh PB-160 | 15W Kablosuz Şarj",
@@ -20527,6 +20531,7 @@ category: "Powerbank",
 },
 {
 id: "p265",
+price: 1462,
 slug: "promosyon-powerbank-10000mah-pb-180",
 category: "Powerbank",
 "title": "Promosyon MagSafe Powerbank 10.000 mAh PB-180 | 15W Kablosuz Şarj",
@@ -20536,7 +20541,7 @@ category: "Powerbank",
 ],
 "availability": "https://schema.org/OutOfStock",
 "shortDesc": "PB-180, 10.000 mAh kapasiteli ve 15W kablosuz şarj destekli MagSafe powerbank modelidir. ABS gövdesine UV renkli logo baskısı uygulanabilir. Toplu sipariş için teklif alın.",
-"longDesc": "Telefonunu Masasında da Yanında da Kullananlar İçin PB-180\n\nPromosyon MagSafe powerbank PB-180, 10.000 mAh kapasiteyi 15W kablosuz şarj desteğiyle birleştirir. Telefonuyla gün boyunca iletişim kuran, toplantılara katılan veya müşteri ziyaretleri yapan kullanıcılar için kurumsal hediye olarak değerlendirilebilir. Manyetik kullanım için telefonun ve kılıfın uyumluluğu sipariş öncesinde kontrol edilmelidir.\n\nLOGONUZ İÇİN RENKLİ UV BASKI\nABS gövde üzerine UV renkli baskı uygulanabilir. Firma logosu, kurum adı veya kampanya tasarımı için baskı yerleşimi ürünün kullanılabilir yüzeyine göre hazırlanır. Tasarımın okunaklılığı ve renklerin görünümü, üretim öncesinde değerlendirilen baskı çalışmasıyla netleştirilir.\n\nKİMLER İÇİN UYGUN?\n• Müşteri görüşmeleri arasında telefonunu kullanan gayrimenkul danışmanları\n• Seyahat eden satış temsilcileri ve bölge yöneticileri\n• Mobil uygulamalarla çalışan proje koordinatörleri\n• Teknoloji odaklı müşteri hediyesi hazırlayan yazılım ve iletişim şirketleri\n• Yeni çalışan karşılama paketleri oluşturan insan kaynakları ekipleri\n\nBu kullanım örnekleri, hedef kitlenize uygun hediye seçimini kolaylaştırmak içindir. Telefon uyumluluğu, ihtiyaç duyulan bağlantılar ve talep edilen adet seçim sırasında birlikte değerlendirilmelidir.\n\nTEKNİK BİLGİLER\n• Model: PB-180\n• Batarya kapasitesi: 10.000 mAh\n• Kablosuz şarj gücü: 15W\n• Manyetik şarj özelliği: MagSafe\n• Gövde malzemesi: ABS\n• Giriş değerleri: 5V/3A, 9V/2A\n• Çıkış değerleri: 5V/3A, 9V/2,22A, 12V/1,67A\n• Logo uygulaması: UV renkli baskı\n\nŞARJ PERFORMANSI HAKKINDA\nUlaşılabilen şarj gücü; telefonun desteklediği özelliklere, kullanılan bağlantıya ve çalışma koşullarına bağlıdır. 10.000 mAh kapasite, her telefonun belirli sayıda tamamen şarj edileceği anlamına gelmez. Telefon bataryasının kapasitesi ve enerji dönüşüm kayıpları kullanım süresini etkiler.\n\nTOPLU SİPARİŞ VE FİYAT\nPB-180 için güncel fiyat teklifi alınmalıdır. Ürünün temin durumu, renk seçimi, logo baskısı ve teslim süresi sipariş öncesinde teyit edilir. Kullanılacak logoyu ve ihtiyaç duyduğunuz adedi paylaşarak firmanıza uygun teklif talep edebilirsiniz.",
+"longDesc": "Telefonunu Masasında da Yanında da Kullananlar İçin PB-180\n\nPromosyon MagSafe powerbank PB-180, 10.000 mAh kapasiteyi 15W kablosuz şarj desteğiyle birleştirir. Telefonuyla gün boyunca iletişim kuran, toplantılara katılan veya müşteri ziyaretleri yapan kullanıcılar için kurumsal hediye olarak değerlendirilebilir. Manyetik kullanım için telefonun ve kılıfın uyumluluğu sipariş öncesinde kontrol edilmelidir.\n\nLOGONUZ İÇİN RENKLİ UV BASKI\nABS gövde üzerine UV renkli baskı uygulanabilir. Firma logosu, kurum adı veya kampanya tasarımı için baskı yerleşimi ürünün kullanılabilir yüzeyine göre hazırlanır. Tasarımın okunaklılığı ve renklerin görünümü, üretim öncesinde değerlendirilen baskı çalışmasıyla netleştirilir.\n\nKİMLER İÇİN UYGUN?\n• Müşteri görüşmeleri arasında telefonunu kullanan gayrimenkul danışmanları\n• Seyahat eden satış temsilcileri ve bölge yöneticileri\n• Mobil uygulamalarla çalışan proje koordinatörleri\n• Teknoloji odaklı müşteri hediyesi hazırlayan yazılım ve iletişim şirketleri\n• Yeni çalışan karşılama paketleri oluşturan insan kaynakları ekipleri\n\nBu kullanım örnekleri, hedef kitlenize uygun hediye seçimini kolaylaştırmak içindir. Telefon uyumluluğu, ihtiyaç duyulan bağlantılar ve talep edilen adet seçim sırasında birlikte değerlendirilmelidir.\n\nTEKNİK BİLGİLER\n• Model: PB-180\n• Batarya kapasitesi: 10.000 mAh\n• Kablosuz şarj gücü: 15W\n• Manyetik şarj özelliği: MagSafe\n• Gövde malzemesi: ABS\n• Giriş değerleri: 5V/3A, 9V/2A\n• Çıkış değerleri: 5V/3A, 9V/2,22A, 12V/1,67A\n• Logo uygulaması: UV renkli baskı\n\nŞARJ PERFORMANSI HAKKINDA\nUlaşılabilen şarj gücü; telefonun desteklediği özelliklere, kullanılan bağlantıya ve çalışma koşullarına bağlıdır. 10.000 mAh kapasite, her telefonun belirli sayıda tamamen şarj edileceği anlamına gelmez. Telefon bataryasının kapasitesi ve enerji dönüşüm kayıpları kullanım süresini etkiler.\n\nTOPLU SİPARİŞ VE FİYAT\nGösterilen birim fiyata KDV ve baskı bedeli dahil değildir. Ürünün temin durumu, renk seçimi, logo baskısı ve teslim süresi sipariş öncesinde teyit edilir. Kullanılacak logoyu ve ihtiyaç duyduğunuz adedi paylaşarak firmanıza uygun teklif talep edebilirsiniz.",
 "faq": [
   {
     "q": "PB-180 modelinin kapasitesi ve kablosuz şarj gücü nedir?",
@@ -20552,7 +20557,7 @@ category: "Powerbank",
   },
   {
     "q": "Ürünün güncel fiyatı nedir?",
-    "a": "PB-180 için fiyat teklifi alınmalıdır. Talep edilen adet, logo uygulaması ve teslimat detayları değerlendirilerek teklif hazırlanır."
+    "a": "PB-180’in güncel birim fiyatını ürün sayfasında KDV hariç görebilirsiniz. Talep edilen adet, logo uygulaması ve teslimat detayları değerlendirilerek teklif hazırlanır."
   },
   {
     "q": "PB-180 şu anda sipariş edilebilir mi?",
@@ -20720,6 +20725,17 @@ Promosyon powerbank 5.000 mAh PB-190 modeli; MagSafe uyumlu kablosuz şarj siste
   ],
   gallery: ["/products/promosyon-powerbank-5000mah-pb-190-v2.jpg"],
   availability: "https://schema.org/OutOfStock",
+},
+{
+  "id": "bati-pb-205",
+  "slug": "promosyon-magsafe-powerbank-10000mah-pb-205",
+  "title": "Promosyon MagSafe Powerbank 10.000 mAh PB-205",
+  "shortDesc": "PB-205 MagSafe powerbank, 10.000 mAh kapasite ve 5 W kablosuz çıkış sunar. Beyaz veya siyah gövdeye renkli UV logo baskısı için 10 adetten itibaren teklif alın.",
+  "longDesc": "PB-205, kurumsal hediye setine logolu powerbank eklemek isteyen ekipler için iki gövde rengi sunar. Renkli UV baskı için beyaz ve siyah zemin arasında seçim yaparken logonuzdaki açık ve koyu tonların zeminden ne kadar ayrıştığını değerlendirin.\n\nŞARJ ÖZELLİKLERİ\n10.000 mAh kapasiteli bu MagSafe powerbank, uyumlu cihazlara 5 W kablosuz çıkış sağlar. Dört kademeli LED göstergeyle şarj seviyesini takip edebilirsiniz. ABS gövdedeki Type-C girişi 5 V / 2 A değerindedir.\n\nKURUMSAL SİPARİŞ\nMinimum sipariş 10 adettir. Teklif talebinize logo dosyanızı, istediğiniz rengi ve adedi ekleyin. Etkinlik tarihinizi kesinleştirmeden önce seçtiğiniz rengin stok durumunu teyit edin.",
+  "price": 840,
+  "availability": "https://schema.org/OutOfStock",
+  "category": "Powerbank",
+  "image": "/products/promosyon-magsafe-powerbank-10000mah-pb-205.webp"
 },
 {
   id: "p267",
@@ -21281,7 +21297,7 @@ Promosyon powerbank 10.000 mAh PB-230 modeli; MagSafe kablosuz şarj teknolojisi
   title:
     "Promosyon Termos TK-170 | 300 ml Logo Baskılı Kurumsal Termos",
 
-  price: 360,
+  price: 380,
 
   category: "Termos",
 
@@ -25912,7 +25928,7 @@ Promosyon plastik kalem PLS-600, zarif beyaz gövdesi ve modern renk detayları 
   id: "p351",
   slug: "promosyon-roller-kalem-rk-100",
   title: "Promosyon Roller Kalem RK-100 | Lazer Baskılı Premium Kalem",
-  price: 56,
+  price: 53.5,
   category: "Kalem",
   image: "/products/promosyon-roller-kalem-rk-100.jpg",
 
@@ -27166,7 +27182,7 @@ Promosyon powerbank 20.000 mAh PB-300 modeli; yüksek kapasitesi, güvenli şarj
 
   title: "Promosyon Powerbank 10.000 mAh PB-310 | Logo Baskılı İnce Tasarım Powerbank",
 
-  price: 570,
+  price: 580,
 
   category: "Powerbank",
 
@@ -31634,7 +31650,7 @@ Promosyon kablo çoğaltıcı KBL-410, LED ışıklı logo alanı, üç farklı 
   shortDesc: "SPK-120, taşıma sapı ve Bluetooth 5.3 bağlantısıyla farklı mekânlara götürülebilen bir hoparlördür. Bluetooth sürümü: 5.3.",
   longDesc: "SPK-120, taşıma sapı ve Bluetooth 5.3 bağlantısıyla farklı mekânlara götürülebilen bir hoparlördür. TF, FM, USB ve AUX destekleri, yalnızca Bluetooth bağlantısıyla sınırlı kalmak istemeyen kullanıcılara alternatifler sunar.\n\nTEKNİK ÖZELLİKLER\n\nModel: SPK-120\nÜrün tipi: Bluetooth hoparlör\nBluetooth sürümü: 5.3\nDestekler: TF, FM, USB, BT, AUX\nBatarya: 800 mAh\nBaskı: Lazer kazıma\nKutu içeriği: Hoparlör ve şarj kablosu\n\nKULLANIM VE UYUMLULUK\n\nBluetooth 5.3 bağlantısı ve TF, FM, USB, AUX destekleri belirtilmiştir. Telefonun Bluetooth bağlantısı ve kullanılacak ses kaynağıyla uyumluluk kontrol edilmelidir.\n\nLOGO UYGULAMASI\n\nLazer kazıma uygulanabilir. Logo ölçüsü ve yerleşimi sipariş tasarımıyla birlikte değerlendirilir.\n\nSİPARİŞ\n\nSPK-120 için adet, logo dosyası ve cihaz/kullanım ihtiyacınızı ileterek teklif alabilirsiniz. Baskı, stok ve teslim süresi sipariş kapsamına göre netleştirilir.",
   faq: [{"q":"Promosyon Bluetooth hoparlör SPK-120 hangi bağlantıları desteklemektedir?","a":"SPK-120 için adet, logo dosyası ve cihaz/kullanım ihtiyacınızı ileterek teklif alabilirsiniz. Baskı, stok ve teslim süresi sipariş kapsamına göre netleştirilir."},{"q":"Ürün üzerine firma logosu uygulanabilir mi?","a":"Lazer kazıma uygulanabilir. Logo ölçüsü ve yerleşimi sipariş tasarımıyla birlikte değerlendirilir."},{"q":"Bluetooth 5.3 teknolojisinin avantajı nedir?","a":"SPK-120 modelinde Bluetooth 5.3 sürümü belirtilmiştir. Kullanılacak cihazın bağlantı uyumu kontrol edilmelidir."},{"q":"Hoparlör taşımaya uygun mudur?","a":"Ürün tipi: Bluetooth hoparlör; Bluetooth sürümü: 5.3; Destekler: TF, FM, USB, BT, AUX; Batarya: 800 mAh; Baskı: Lazer kazıma; Kutu içeriği: Hoparlör ve şarj kablosu. Taşıma ve kullanım biçimi modelin gövde formuna göre değerlendirilir."},{"q":"SPK-120 kurumsal promosyon olarak tercih edilebilir mi?","a":"SPK-120 için adet, logo dosyası ve cihaz/kullanım ihtiyacınızı ileterek teklif alabilirsiniz. Baskı, stok ve teslim süresi sipariş kapsamına göre netleştirilir."},{"q":"Toplu sipariş verilebilir mi?","a":"SPK-120 için adet, logo dosyası ve cihaz/kullanım ihtiyacınızı ileterek teklif alabilirsiniz. Baskı, stok ve teslim süresi sipariş kapsamına göre netleştirilir."}],
-  price: 484
+  price: 380
 },
 {
   id: "p441",
@@ -36834,20 +36850,20 @@ Promosyon tarihsiz defter TD-430, cep boy yapısı, premium kenar boyalı tasar�
   id: "p503",
   slug: "promosyon-tarihsiz-defter-td-460",
   title:
-    "Promosyon Tarihsiz Defter TD-460 | Mini Boy 80 gr Logo Baskılı Defter",
-  price: 89.2,
+    "Promosyon Tarihsiz Defter TD-460 | Mini Boy 60 gr/m² Logo Baskılı Defter",
+  price: 92,
   category: "Tarihsiz Defter",
   image: "/products/promosyon-tarihsiz-defter-td-460.jpg",
 
   shortDesc:
-    "Promosyon tarihsiz defter TD-460, 9,5 x 14 cm mini boy ölçüsü, 196 sayfa 80 gr krem kağıdı ve lastikli termo deri kapağı ile logo baskıya uygun taşınabilir kurumsal promosyon defter modelidir.",
+    "TD-460 mini boy promosyon defter, 9,5 x 14 cm ölçüsünde, lastikli termo deri kapaklıdır. 96 yaprak krem kâğıt (60 gr/m²) içerir. Logo baskısı için teklif alın.",
 
   longDesc: `
 Promosyon tarihsiz defter TD-460, kompakt ölçüsü ve kaliteli iç yapısı ile günlük kullanımda maksimum pratiklik sunan şık bir promosyon defter modelidir. Küçük boyutuna rağmen geniş sayfa kapasitesi sayesinde uzun süreli kullanım sağlar ve markanızın kullanıcıların yanında sürekli görünür olmasına yardımcı olur.
 
 9,5 x 14 cm ölçüsü, cepte, çantada veya evrak çantasında rahatlıkla taşınabilecek ideal bir mini boy yapı sunar. Hızlı not alma, toplantı hatırlatmaları, görev listeleri ve saha kullanımı için oldukça uygundur. Özellikle satış ekipleri ve mobil çalışanlar için pratik bir çözüm oluşturur.
 
-196 sayfa 80 gr krem kağıt, mini boyutuna rağmen uzun süreli kullanım imkanı sunar. Göz yormayan doğal tonlu sayfalar sayesinde rahat ve konforlu bir yazım deneyimi sağlar. Günlük not alma, planlama ve organizasyon işlemleri için ideal bir iç yapıya sahiptir.
+60 gr/m² gramajında 96 yaprak krem kâğıt, mini boyutuna rağmen uzun süreli kullanım imkanı sunar. Göz yormayan doğal tonlu sayfalar sayesinde rahat ve konforlu bir yazım deneyimi sağlar. Günlük not alma, planlama ve organizasyon işlemleri için ideal bir iç yapıya sahiptir.
 
 Termo deri kapak, kaliteli dokusu ve dayanıklı yapısı ile ürüne profesyonel bir görünüm kazandırır. Elastik kapama bandı, defterin kapalı kalmasını sağlayarak sayfaların düzenli ve güvenli şekilde korunmasına yardımcı olur.
 
@@ -36857,7 +36873,7 @@ Mini boyutuna rağmen premium görünüm sunan TD-460, fuarlar, seminerler, eği
 
 NEDEN PROMOSYON TARİHSİZ DEFTER TD-460 TERCİH EDİLMELİ?
 • 9,5 x 14 cm taşınabilir mini boy tasarım
-• 196 sayfa 80 gr krem kağıt
+• 96 yaprak krem kâğıt (60 gr/m²)
 • Lastikli kapama sistemi
 • Termo deri kapak
 • Gofre ve dijital baskıya uygun
@@ -36900,8 +36916,8 @@ TEKNİK ÖZELLİKLER
 • Model: TD-460
 • Ürün Türü: Promosyon Tarihsiz Defter
 • Boyut: 9,5 x 14 cm
-• Sayfa Sayısı: 196 Sayfa
-• Kağıt Türü: 80 gr Krem Kağıt
+• Yaprak Sayısı: 96 yaprak
+• Kağıt Türü: 60 gr/m² Krem Kağıt
 • Kapak Türü: Termo Deri
 • Kapama Özelliği: Elastik Bant
 • Baskı Türleri: Gofre Baskı / Dijital Baskı
@@ -36917,8 +36933,8 @@ Promosyon tarihsiz defter TD-460, mini boy tasarımı, kaliteli malzeme yapısı
       a: "Promosyon tarihsiz defter TD-460, 9,5 x 14 cm ölçüsündedir. Mini boy yapısı sayesinde kolay taşınabilir ve günlük kullanıma uygundur.",
     },
     {
-      q: "Kağıt ve sayfa özellikleri nelerdir?",
-      a: "Defter, 196 sayfa 80 gr krem kağıttan üretilmiştir. Göz yormayan yapısı ile konforlu bir yazım deneyimi sunar.",
+      q: "Hangi kâğıt kullanılır ve defter kaç yapraktır?",
+      a: "Defterde 60 gr/m² gramajında 96 yaprak krem kâğıt bulunur. Göz yormayan yapısı ile konforlu bir yazım deneyimi sunar.",
     },
     {
       q: "Logo baskı hangi yöntemlerle uygulanabilir?",
@@ -38493,6 +38509,7 @@ Promosyon roller kalem RK-300, lazer baskıya uygun yüzeyi, modern mat tasarım
 },
 {
   id: "p532",
+  price: 220,
   slug: "promosyon-roller-kalem-rk-310-renkli",
   title: "Promosyon Roller Kalem RK-310 | Parlak Kapaklı Logo Baskılı Kalem",
   category: "Kalem",
@@ -38534,7 +38551,7 @@ TEKNİK BİLGİ VE SİPARİŞ
 • Tasarım: Çizgili gövde ve parlak kapak
 • Kategori: Promosyon Kalem
 
-Ürün ölçüsü, mürekkep rengi, baskı alanı ve minimum sipariş miktarı teklif aşamasında teyit edilir. Güncel fiyat; sipariş adedi, stok durumu ve logo uygulamasına göre paylaşılır.
+Ürün ölçüsü, mürekkep rengi, baskı alanı ve minimum sipariş miktarı teklif aşamasında teyit edilir. Toplu sipariş teklifi, sipariş adedi, stok durumu ve logo uygulamasına göre paylaşılır.
 
 SIKÇA SORULAN SORULAR
 
@@ -38555,6 +38572,7 @@ Promosyon roller kalem RK-310 için güncel ürün, baskı ve teslimat bilgileri
 },
 {
   id: "p533",
+  price: 210,
   slug: "promosyon-roller-kalem-rk-320-metal-vip-mavi-murekkep",
   title: "Promosyon Roller Kalem RK-320 | Desenli Gövdeli Logo Baskılı Kalem",
   category: "Kalem",
@@ -38600,7 +38618,7 @@ TEKNİK BİLGİLER
 Ürün ölçüsü, gövde malzemesi, mürekkep rengi ve baskı alanı sipariş öncesinde teyit edilir.
 
 FİYAT VE TOPLU SİPARİŞ
-Güncel fiyat için teklif alınız. Sipariş miktarı, renk, stok durumu ve logo uygulaması talebinize göre fiyatlandırma yapılır. Minimum sipariş miktarı ve teslimat süresi teklif aşamasında paylaşılır.
+Gösterilen birim fiyata KDV ve baskı bedeli dahil değildir. Sipariş miktarı, renk, stok durumu ve logo uygulaması talebinize göre fiyatlandırma yapılır. Minimum sipariş miktarı ve teslimat süresi teklif aşamasında paylaşılır.
 
 SIKÇA SORULAN SORULAR
 
@@ -38724,6 +38742,17 @@ Promosyon roller kalem RK-330, estetik tasarımı, kaliteli yazım performansı 
       a: "Teslim süresi sipariş adedi, baskı yöntemi ve üretim yoğunluğuna göre değişmektedir. Güncel termin bilgisi teklif aşamasında paylaşılır.",
     },
   ],
+},
+{
+  "id": "bati-rk-345",
+  "slug": "promosyon-roller-kalem-rk-345",
+  "title": "Promosyon Roller Kalem RK-345 | Lazer Baskılı",
+  "shortDesc": "RK-345 logolu roller kalem, mavi refil ve dört gövde rengiyle sunulur. 40 × 5,5 mm alana lazer baskı için 50 adetten itibaren toptan teklif alın.",
+  "longDesc": "RK-345 promosyon roller kalemle toplantı dosyalarınızı hazırlarken her ekip için farklı bir gövde rengi seçebilirsiniz. Parlak füme, mat gri, lacivert ve siyah seçeneklerinin tümünde yazı rengi mavidir.\n\nLAZER BASKI VE ÖLÇÜLER\nKalem 140 mm uzunluğunda ve 12 mm çapındadır. Lazer baskı alanı 40 × 5,5 mm ölçüsündedir. Logonuzun altında küçük bir slogan varsa bu dar alanda okunabilirliği korumak için yatay logo seçeneğini de teklif talebinize ekleyebilirsiniz.\n\nTOPTAN ROLLER KALEM SİPARİŞİ\nBir kutuda 50, bir kolide 500 kalem bulunur. Minimum sipariş 50 adettir. Kurumsal promosyon kalem teklifiniz için RK-345 koduyla birlikte renk tercihlerinizi, adetleri ve baskı dosyanızı paylaşın.",
+  "price": 210,
+  "availability": "https://schema.org/InStock",
+  "category": "Kalem",
+  "image": "/products/promosyon-roller-kalem-rk-345.webp"
 },
 {
   id: "p535",
@@ -42962,7 +42991,7 @@ Promosyon organizer ORG-250 modeli; termo deri kapak yapısı, modern yüzey dok
   shortDesc: "TT-120, siyah renkli ayaklı tasarımıyla telefonu masa üzerinde konumlandırmak için sunulan bir standdır. Ürün tipi: Telefon standı.",
   longDesc: "TT-120, siyah renkli ayaklı tasarımıyla telefonu masa üzerinde konumlandırmak için sunulan bir standdır. Görüntülü görüşme ve masa başında ekran takibi gibi kullanım amaçları için cihazın ölçüsüne göre seçilebilir.\n\nTEKNİK ÖZELLİKLER\n\nModel: TT-120\nÜrün tipi: Telefon standı\nRenk: Siyah\nKullanım: Masaüstü\n\nKULLANIM VE UYUMLULUK\n\nTelefon ve kılıf ölçüsünün standın taşıma alanına uygunluğu kontrol edilmelidir. Bu model, şarj ünitesi yerine telefon standı olarak sunulmaktadır.\n\nLOGO UYGULAMASI\n\nLogo uygulamasının yöntemi ve alanı, ürün yüzeyi ile logo tasarımına göre teklif aşamasında belirlenir. Baskı bedeli ayrıca değerlendirilir.\n\nSİPARİŞ\n\nTT-120 için adet, logo dosyası ve cihaz/kullanım ihtiyacınızı ileterek teklif alabilirsiniz. Baskı, stok ve teslim süresi sipariş kapsamına göre netleştirilir.",
   faq: [{"q":"Promosyon telefon standı TT-120 hangi telefonlarla uyumludur?","a":"TT-120 için adet, logo dosyası ve cihaz/kullanım ihtiyacınızı ileterek teklif alabilirsiniz. Baskı, stok ve teslim süresi sipariş kapsamına göre netleştirilir."},{"q":"Telefon standının açısı ayarlanabilir mi?","a":"Ürün tipi: Telefon standı; Renk: Siyah; Kullanım: Masaüstü. Katlama ve açı aralığının kullanım ihtiyacınıza uygunluğu sipariş öncesinde kontrol edilir."},{"q":"Ürün katlanabilir mi?","a":"Ürün tipi: Telefon standı; Renk: Siyah; Kullanım: Masaüstü. Katlama ve açı aralığının kullanım ihtiyacınıza uygunluğu sipariş öncesinde kontrol edilir."},{"q":"Ürün üzerine firma logosu uygulanabilir mi?","a":"Logo uygulamasının yöntemi ve alanı, ürün yüzeyi ile logo tasarımına göre teklif aşamasında belirlenir. Baskı bedeli ayrıca değerlendirilir."},{"q":"Telefon standı masaüstü kullanımı için uygun mudur?","a":"Ürün tipi: Telefon standı; Renk: Siyah; Kullanım: Masaüstü. Telefon ve kılıf ölçüsünün standın taşıma alanına uygunluğu kontrol edilmelidir. Bu model, şarj ünitesi yerine telefon standı olarak sunulmaktadır."},{"q":"Kurumsal toplu sipariş verilebilir mi?","a":"TT-120 için adet, logo dosyası ve cihaz/kullanım ihtiyacınızı ileterek teklif alabilirsiniz. Baskı, stok ve teslim süresi sipariş kapsamına göre netleştirilir."}],
-  price: 120
+  price: 130
 },
 {
   id: "p593",
@@ -44110,12 +44139,13 @@ Kampanya ve indirim duyuruları
 },
 {
   id: "p632",
+  price: 880,
   slug: "promosyon-vip-set-vip-290-defter-kalem-anahtarlik-kurumsal-hediye-seti",
   title: "Promosyon VIP Set VIP-290 | Defter, Roller Kalem ve Anahtarlıklı Kurumsal Hediye Seti",
   category: "VIP Ürünler",
   image: "/products/promosyon-vip-set-vip-290-v2.jpg",
   shortDesc: "Promosyon VIP set VIP-290; 14,5 x 21 cm termo deri defter, Deri-metal anahtarlık, Roller kalem. Kurumsal hediye çalışmaları için set ve logo teklifi alabilirsiniz.",
-  longDesc: "Promosyon VIP set VIP-290, iş hayatında kullanılabilecek ürünleri aynı sunumda bir araya getiren kurumsal hediye seçeneğidir. Yönetici, çalışan ve müşteri hediyesi çalışmalarında set içeriği ve kullanım ihtiyacına göre değerlendirilebilir.\n\nSET İÇERİĞİ\n\n• 14,5 x 21 cm termo deri defter\n• Deri-metal anahtarlık\n• Roller kalem\n\nTEKNİK BİLGİLER\n\nModel: VIP-290\nKategori: VIP Ürünler\nKutu Ölçüsü: 22,7 x 22,7 x 3,5 cm\n\nSetteki ürünlerin ölçü, kapasite ve malzeme bilgileri yukarıdaki içerikte belirtilmiştir. Şarj uyumluluğu, baskı alanları ve ambalaj ayrıntıları sipariş öncesinde kullanım ihtiyacına göre değerlendirilir.\n\nRENK VE STOK\n\nRenk, stok ve siparişe uygunluk teklif aşamasında teyit edilir. Görseldeki renk ve yerleşim, logo çalışması ve sipariş kapsamıyla birlikte değerlendirilir.\n\nLOGO UYGULAMASI\n\nLogo uygulamasının yöntemi, alanı ve bedeli set içindeki ürünlerin yüzeyine ve logo tasarımına göre teklif aşamasında belirlenir.\n\nSİPARİŞ VE FİYAT BİLGİSİ\n\nSipariş için ürün kodunu, adedi, renk tercihinizi ve logo dosyanızı iletebilirsiniz. Güncel stok, minimum sipariş adedi, baskı bedeli ve teslim süresi teklif aşamasında netleştirilir. Bu model için sayısal liste fiyatı belirtilmemiştir; güncel fiyat için teklif alın.",
+  longDesc: "Promosyon VIP set VIP-290, iş hayatında kullanılabilecek ürünleri aynı sunumda bir araya getiren kurumsal hediye seçeneğidir. Yönetici, çalışan ve müşteri hediyesi çalışmalarında set içeriği ve kullanım ihtiyacına göre değerlendirilebilir.\n\nSET İÇERİĞİ\n\n• 14,5 x 21 cm termo deri defter\n• Deri-metal anahtarlık\n• Roller kalem\n\nTEKNİK BİLGİLER\n\nModel: VIP-290\nKategori: VIP Ürünler\nKutu Ölçüsü: 22,7 x 22,7 x 3,5 cm\n\nSetteki ürünlerin ölçü, kapasite ve malzeme bilgileri yukarıdaki içerikte belirtilmiştir. Şarj uyumluluğu, baskı alanları ve ambalaj ayrıntıları sipariş öncesinde kullanım ihtiyacına göre değerlendirilir.\n\nRENK VE STOK\n\nRenk, stok ve siparişe uygunluk teklif aşamasında teyit edilir. Görseldeki renk ve yerleşim, logo çalışması ve sipariş kapsamıyla birlikte değerlendirilir.\n\nLOGO UYGULAMASI\n\nLogo uygulamasının yöntemi, alanı ve bedeli set içindeki ürünlerin yüzeyine ve logo tasarımına göre teklif aşamasında belirlenir.\n\nSİPARİŞ VE FİYAT BİLGİSİ\n\nSipariş için ürün kodunu, adedi, renk tercihinizi ve logo dosyanızı iletebilirsiniz. Güncel stok, minimum sipariş adedi, baskı bedeli ve teslim süresi teklif aşamasında netleştirilir. Gösterilen birim fiyata KDV ve baskı bedeli dahil değildir.",
   faq: [{"q":"VIP-290 setinin içerisinde hangi ürünler bulunur?","a":"14,5 x 21 cm termo deri defter; Deri-metal anahtarlık; Roller kalem."},{"q":"VIP-290 setinin kutu ve ölçü bilgileri nedir?","a":"Kutu ölçüsü 22,7 x 22,7 x 3,5 cm. Set içindeki ürünlerin ölçü ve kapasite bilgileri ürün açıklamasında yer almaktadır. Belirtilmeyen ambalaj ayrıntıları sipariş öncesinde teyit edilir."},{"q":"VIP-290 hangi renk seçenekleriyle sunulur?","a":"Renk, stok ve siparişe uygunluk teklif aşamasında teyit edilir. Görseldeki renk ve yerleşim, logo çalışması ve sipariş kapsamıyla birlikte değerlendirilir."},{"q":"VIP-290 setine firma logosu uygulanabilir mi?","a":"Logo uygulamasının yöntemi, alanı ve bedeli set içindeki ürünlerin yüzeyine ve logo tasarımına göre teklif aşamasında belirlenir."},{"q":"VIP-290 seti kişiselleştirilebilir mi?","a":"Logo tasarımı ve ürün yerleşimi için teklif alabilirsiniz. İçerik değişikliği, uyumluluk ve ek maliyetler sipariş öncesinde ayrıca değerlendirilir."},{"q":"VIP-290 için toplu sipariş nasıl verilir?","a":"Sipariş için ürün kodunu, adedi, renk tercihinizi ve logo dosyanızı iletebilirsiniz. Güncel stok, minimum sipariş adedi, baskı bedeli ve teslim süresi teklif aşamasında netleştirilir."}]
 },
 {
@@ -46671,13 +46701,14 @@ Promosyon Seramik Kupa 275 ml SK-110 modeli; kaliteli seramik gövdesi, süblima
 },
 {
   id: "p705",
+  price: 2350,
   slug: "promosyon-teknolojik-spk-110",
   category: "Teknolojik Ürünler",
   title: "Promosyon Kompakt Bluetooth Hoparlör SPK-110",
   image: "/products/promosyon-teknolojik-spk-110-v2.jpg",
   shortDesc: "SPK-110, kompakt ve köşeli gövdesiyle masa üzerinde kullanılabilecek Bluetooth hoparlör modelleri arasındadır. Ürün tipi: Bluetooth hoparlör.",
   longDesc: "SPK-110, kompakt ve köşeli gövdesiyle masa üzerinde kullanılabilecek Bluetooth hoparlör modelleri arasındadır. Modelin bağlantı ayrıntıları ve teslim kapsamı, talep edilen kullanım senaryosuna göre sipariş öncesinde değerlendirilir.\n\nTEKNİK ÖZELLİKLER\n\nModel: SPK-110\nÜrün tipi: Bluetooth hoparlör\nGövde formu: Kompakt, köşeli\n\nKULLANIM VE UYUMLULUK\n\nBluetooth bağlantılı ses kaynağıyla kullanım için cihaz modeli kontrol edilmelidir. Bluetooth sürümü, ses gücü, batarya kapasitesi, çalma süresi ve şarj girişi sipariş öncesinde netleştirilir.\n\nLOGO UYGULAMASI\n\nLogo uygulamasının yöntemi ve alanı, ürün yüzeyi ile logo tasarımına göre teklif aşamasında belirlenir. Baskı bedeli ayrıca değerlendirilir.\n\nSİPARİŞ\n\nSPK-110 için adet, logo dosyası ve cihaz/kullanım ihtiyacınızı ileterek teklif alabilirsiniz. Baskı, stok ve teslim süresi sipariş kapsamına göre netleştirilir.",
-  faq: [{"q":"SPK-110 modelinin öne çıkan özellikleri nelerdir?","a":"Ürün tipi: Bluetooth hoparlör; Gövde formu: Kompakt, köşeli."},{"q":"SPK-110 hangi cihazlarla kullanılabilir?","a":"Bluetooth bağlantılı ses kaynağıyla kullanım için cihaz modeli kontrol edilmelidir. Bluetooth sürümü, ses gücü, batarya kapasitesi, çalma süresi ve şarj girişi sipariş öncesinde netleştirilir."},{"q":"SPK-110 üzerine hangi logo uygulaması yapılabilir?","a":"Logo uygulamasının yöntemi ve alanı, ürün yüzeyi ile logo tasarımına göre teklif aşamasında belirlenir. Baskı bedeli ayrıca değerlendirilir."},{"q":"SPK-110 hangi renklerde sunulur?","a":"Renk ve güncel stok seçenekleri teklif aşamasında paylaşılır."},{"q":"SPK-110 fiyatı nasıl belirlenir?","a":"Güncel fiyat için teklif alın. Baskı ve teslim kapsamına göre fiyatlandırma yapılır."},{"q":"SPK-110 için toplu sipariş nasıl verilir?","a":"SPK-110 için adet, logo dosyası ve cihaz/kullanım ihtiyacınızı ileterek teklif alabilirsiniz. Baskı, stok ve teslim süresi sipariş kapsamına göre netleştirilir."}]
+  faq: [{"q":"SPK-110 modelinin öne çıkan özellikleri nelerdir?","a":"Ürün tipi: Bluetooth hoparlör; Gövde formu: Kompakt, köşeli."},{"q":"SPK-110 hangi cihazlarla kullanılabilir?","a":"Bluetooth bağlantılı ses kaynağıyla kullanım için cihaz modeli kontrol edilmelidir. Bluetooth sürümü, ses gücü, batarya kapasitesi, çalma süresi ve şarj girişi sipariş öncesinde netleştirilir."},{"q":"SPK-110 üzerine hangi logo uygulaması yapılabilir?","a":"Logo uygulamasının yöntemi ve alanı, ürün yüzeyi ile logo tasarımına göre teklif aşamasında belirlenir. Baskı bedeli ayrıca değerlendirilir."},{"q":"SPK-110 hangi renklerde sunulur?","a":"Renk ve güncel stok seçenekleri teklif aşamasında paylaşılır."},{"q":"SPK-110 fiyatı nasıl belirlenir?","a":"Gösterilen birim fiyata KDV ve baskı bedeli dahil değildir. Baskı ve teslim kapsamına göre fiyatlandırma yapılır."},{"q":"SPK-110 için toplu sipariş nasıl verilir?","a":"SPK-110 için adet, logo dosyası ve cihaz/kullanım ihtiyacınızı ileterek teklif alabilirsiniz. Baskı, stok ve teslim süresi sipariş kapsamına göre netleştirilir."}]
 },
 {
   id: "p706",
@@ -46725,13 +46756,14 @@ Promosyon Seramik Kupa 275 ml SK-110 modeli; kaliteli seramik gövdesi, süblima
 },
 {
   id: "p710",
+  price: 132,
   slug: "promosyon-teknolojik-tt-190",
   category: "Teknolojik Ürünler",
   title: "Promosyon Metal Ayarlanabilir Telefon Standı TT-190",
   image: "/products/promosyon-teknolojik-tt-190-v2.jpg",
   shortDesc: "TT-190, metal gövdeli ayarlanabilir stand seçeneğidir. Ürün tipi: Ayarlanabilir telefon standı.",
   longDesc: "TT-190, metal gövdeli ayarlanabilir stand seçeneğidir. Üretici 10 kg taşıma kapasitesi belirtmektedir; kullanılacak cihazın ölçüsü, ağırlığı ve stand üzerindeki dengesi sipariş öncesinde birlikte değerlendirilmelidir.\n\nTEKNİK ÖZELLİKLER\n\nModel: TT-190\nÜrün tipi: Ayarlanabilir telefon standı\nMalzeme: Metal\nBelirtilen taşıma kapasitesi: 10 kg\nBaskı: Lazer, serigrafi\n\nKULLANIM VE UYUMLULUK\n\nÜreticinin belirttiği 10 kg taşıma kapasitesine ek olarak cihazın ölçüsü, ağırlık dağılımı ve stand üzerindeki dengesi kontrol edilmelidir. Kablosuz şarj özelliği belirtilmemiştir.\n\nLOGO UYGULAMASI\n\nLazer ve serigrafi baskı seçenekleri belirtilmiştir. Logo tasarımına uygun yöntem ve baskı alanı teklif aşamasında seçilir.\n\nSİPARİŞ\n\nTT-190 için adet, logo dosyası ve cihaz/kullanım ihtiyacınızı ileterek teklif alabilirsiniz. Baskı, stok ve teslim süresi sipariş kapsamına göre netleştirilir.",
-  faq: [{"q":"TT-190 modelinin öne çıkan özellikleri nelerdir?","a":"Ürün tipi: Ayarlanabilir telefon standı; Malzeme: Metal; Belirtilen taşıma kapasitesi: 10 kg; Baskı: Lazer, serigrafi."},{"q":"TT-190 hangi cihazlarla kullanılabilir?","a":"Üreticinin belirttiği 10 kg taşıma kapasitesine ek olarak cihazın ölçüsü, ağırlık dağılımı ve stand üzerindeki dengesi kontrol edilmelidir. Kablosuz şarj özelliği belirtilmemiştir."},{"q":"TT-190 üzerine hangi logo uygulaması yapılabilir?","a":"Lazer ve serigrafi baskı seçenekleri belirtilmiştir. Logo tasarımına uygun yöntem ve baskı alanı teklif aşamasında seçilir."},{"q":"TT-190 hangi renklerde sunulur?","a":"Renk ve güncel stok seçenekleri teklif aşamasında paylaşılır."},{"q":"TT-190 fiyatı nasıl belirlenir?","a":"Güncel fiyat için teklif alın. Baskı ve teslim kapsamına göre fiyatlandırma yapılır."},{"q":"TT-190 için toplu sipariş nasıl verilir?","a":"TT-190 için adet, logo dosyası ve cihaz/kullanım ihtiyacınızı ileterek teklif alabilirsiniz. Baskı, stok ve teslim süresi sipariş kapsamına göre netleştirilir."}]
+  faq: [{"q":"TT-190 modelinin öne çıkan özellikleri nelerdir?","a":"Ürün tipi: Ayarlanabilir telefon standı; Malzeme: Metal; Belirtilen taşıma kapasitesi: 10 kg; Baskı: Lazer, serigrafi."},{"q":"TT-190 hangi cihazlarla kullanılabilir?","a":"Üreticinin belirttiği 10 kg taşıma kapasitesine ek olarak cihazın ölçüsü, ağırlık dağılımı ve stand üzerindeki dengesi kontrol edilmelidir. Kablosuz şarj özelliği belirtilmemiştir."},{"q":"TT-190 üzerine hangi logo uygulaması yapılabilir?","a":"Lazer ve serigrafi baskı seçenekleri belirtilmiştir. Logo tasarımına uygun yöntem ve baskı alanı teklif aşamasında seçilir."},{"q":"TT-190 hangi renklerde sunulur?","a":"Renk ve güncel stok seçenekleri teklif aşamasında paylaşılır."},{"q":"TT-190 fiyatı nasıl belirlenir?","a":"Gösterilen birim fiyata KDV ve baskı bedeli dahil değildir. Baskı ve teslim kapsamına göre fiyatlandırma yapılır."},{"q":"TT-190 için toplu sipariş nasıl verilir?","a":"TT-190 için adet, logo dosyası ve cihaz/kullanım ihtiyacınızı ileterek teklif alabilirsiniz. Baskı, stok ve teslim süresi sipariş kapsamına göre netleştirilir."}]
 },
 
 {

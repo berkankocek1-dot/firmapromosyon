@@ -24,8 +24,8 @@ const faqItems = [
     "answer": "TD-460 lastikli termo deri kapaklı olarak tanımlanır. TD-470 ürün bilgilerinde terzi dikiş cilt yapısı bulunur. Bu özellikler bütün küçük boy defterlerde ortak değildir."
   },
   {
-    "question": "Sayfa sayıları aynı mı?",
-    "answer": "TD-430 ve TD-460 için 196 sayfa, TD-470 için 80 sayfa belirtilir. Sayfa sayısı ile yaprak sayısını aynı kabul etmeyin; güncel ürün bilgilerini sipariş öncesinde teyit edin."
+    "question": "Modellerin sayfa ve yaprak sayıları nedir?",
+    "answer": "TD-430 için 196 sayfa, TD-460 için 96 yaprak ve TD-470 için 80 sayfa belirtilir. Sayfa sayısı ile yaprak sayısını aynı kabul etmeyin; güncel ürün bilgilerini sipariş öncesinde teyit edin."
   },
   {
     "question": "Küçük boy defterlere logo uygulanabilir mi?",
@@ -64,16 +64,16 @@ export default function Page() {
       <section className="mt-12 space-y-5 rounded-2xl bg-gray-50 px-6 py-8 text-gray-600 md:px-8 border border-gray-200">
         <h2 className="text-2xl font-bold text-black">Cep Boy ve Mini Defterlerde Ebat Karşılaştırması</h2>
         <p>Küçük boy bir defter seçerken taşıma alanını ve not alma ihtiyacını birlikte değerlendirin. Cep veya küçük çantada taşınacak bir modelde dış ölçü kadar kalınlık da önemlidir. Bu gruptaki üç ürünün ölçüleri birbirinden farklıdır; cep boy ifadesi her cebe aynı şekilde sığacakları anlamına gelmez.</p>
-        <div className="overflow-x-auto"><table className="w-full min-w-[480px] text-left text-sm"><caption className="sr-only">Cep ve mini boy defter ölçüleri ve özellikleri</caption><thead><tr><th scope="col" className="p-3 text-black">Model</th><th scope="col" className="p-3 text-black">Ölçü ve sayfa</th><th scope="col" className="p-3 text-black">Belirtilen ayrıntı</th></tr></thead><tbody>{[
-         ["TD-430", "10 x 17 cm, 196 sayfa", "Kenar boyalı, Ivory kâğıt"], ["TD-460", "9,5 x 14 cm, 196 sayfa", "Lastikli termo deri kapak, 80 gr krem kâğıt"], ["TD-470", "9 x 14 cm, 80 sayfa", "Terzi dikiş, Ivory kâğıt"],
+        <div className="overflow-x-auto"><table className="w-full min-w-[480px] text-left text-sm"><caption className="sr-only">Cep ve mini boy defter ölçüleri ve özellikleri</caption><thead><tr><th scope="col" className="p-3 text-black">Model</th><th scope="col" className="p-3 text-black">Ölçü ve sayfa veya yaprak sayısı</th><th scope="col" className="p-3 text-black">Belirtilen ayrıntı</th></tr></thead><tbody>{[
+         ["TD-430", "10 x 17 cm, 196 sayfa", "Kenar boyalı, Ivory kâğıt"], ["TD-460", "9,5 x 14 cm, 96 yaprak", "Lastikli termo deri kapak, 60 gr/m² krem kâğıt"], ["TD-470", "9 x 14 cm, 80 sayfa", "Terzi dikiş, Ivory kâğıt"],
         ].map(([code, size, feature]) => <tr key={code} className="border-t border-gray-200"><th scope="row" className="p-3 font-semibold text-black">{code}</th><td className="p-3">{size}</td><td className="p-3">{feature}</td></tr>)}</tbody></table></div>
         <h3 className="text-xl font-bold text-black">Taşınacak Alanı Ölçerek Seçin</h3>
         <p>TD-430 10 x 17 cm ölçüsüyle bu üçlüde daha uzun bir seçenektir. TD-460 9,5 x 14 cm, TD-470 ise 9 x 14 cm olarak belirtilir. Kullanacağınız cep, çanta bölmesi veya hediye kutusuyla kapalı ürünün dış ölçülerini karşılaştırın. Kalınlık ve varsa kapak çıkıntıları için güncel ürün bilgisi isteyin.</p>
         <h3 className="text-xl font-bold text-black">Lastikli Kapak ve Terzi Dikiş Cilt</h3>
         <p>TD-460 açıklamasında lastikli termo deri kapak bulunur. TD-470 terzi dikiş cilt yapısıyla tanımlanır. TD-430 ise kenar boyalı tasarımıyla öne çıkar. Bunlar farklı ayrıntılardır; bir modeldeki kapama veya cilt özelliğini diğer iki modelde de var kabul etmeyin. Kullanım biçiminize uygunluğu ürün görselleri veya numuneyle değerlendirin.</p>
-        <h3 className="text-xl font-bold text-black">196 Sayfa ile 80 Sayfa Arasındaki Seçim</h3>
-        <p>TD-430 ve TD-460 için 196 sayfa, TD-470 için 80 sayfa bilgisi belirtilir. Günlük kısa notlar ve daha uzun süreli kayıt ihtiyacı için sayfa sayısını yazım alanıyla birlikte düşünün. Sayfa ile yaprak sayısı aynı değildir; kıyaslamayı ürün açıklamalarındaki birim üzerinden yapın.</p>
-        <p>TD-460 açıklamasında 80 gr krem kâğıt, TD-430 ve TD-470 için Ivory kâğıt belirtilir. Kâğıt gramajını ya da çizgili, kareli veya düz iç düzeni tüm modellere genellemeyin. Belirli bir sayfa yapısı veya kalemle kullanım arıyorsanız iç sayfa örneği isteyin.</p>
+        <h3 className="text-xl font-bold text-black">Defter Seçiminde Sayfa ve Yaprak Sayısı</h3>
+        <p>TD-430 için 196 sayfa, TD-460 için 96 yaprak ve TD-470 için 80 sayfa belirtilir. Günlük kısa notlar ve daha uzun süreli kayıt ihtiyacı için sayfa sayısını yazım alanıyla birlikte düşünün. Sayfa ile yaprak sayısı aynı değildir; kıyaslamayı ürün açıklamalarındaki birim üzerinden yapın.</p>
+        <p>TD-460 açıklamasında 60 gr/m² krem kâğıt, TD-430 ve TD-470 için Ivory kâğıt belirtilir. Kâğıt gramajını ya da çizgili, kareli veya düz iç düzeni tüm modellere genellemeyin. Belirli bir sayfa yapısı veya kalemle kullanım arıyorsanız iç sayfa örneği isteyin.</p>
         <h3 className="text-xl font-bold text-black">Küçük Kapakta Okunabilir Logo</h3>
         <p>Küçük boy kapakta firma adı ve logo için kullanılabilir alan sınırlı olabilir. Çok satırlı iletişim bilgileri ve ince çizgiler gerçek uygulama ölçüsünde değerlendirilmelidir. Mümkünse vektörel logo gönderin; konum, renk ve ölçüyü kapak malzemesine uygun yöntemle birlikte netleştirin.</p>
         <p>TD-460’ın lastik alanını veya diğer modellerin kapak ayrıntılarını logo yerleşiminde dikkate alın. Her kapakta aynı baskı yönteminin uygulanabildiğini varsaymayın. Tasarımı üretim öncesinde onaylayın; kalem veya kutu istiyorsanız paket içeriğini ayrıca belirtin.</p>
